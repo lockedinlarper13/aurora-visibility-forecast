@@ -1,0 +1,18 @@
+test_notebook (unittest.loader._FailedTest.test_notebook) ... ERROR
+
+======================================================================
+ERROR: test_notebook (unittest.loader._FailedTest.test_notebook)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_notebook
+Traceback (most recent call last):
+  File "/Users/leo/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/lib/python3.13/unittest/loader.py", line 141, in loadTestsFromName
+    module = __import__(module_name)
+  File "/Users/leo/Aurora_Prepublication/AUR-052/test_notebook.py", line 6, in <module>
+    import execute_notebook as runner
+ModuleNotFoundError: No module named 'execute_notebook'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

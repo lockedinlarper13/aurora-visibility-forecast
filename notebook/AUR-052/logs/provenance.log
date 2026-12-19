@@ -1,0 +1,23 @@
+Vendor tag commit locators:
+76a38ab80adda222dc59857f63a1636201186b0c
+48bbb061c6f1ff7b8151a86ec3ec6f1db273a31b
+aur050-fixtures:AUR-050/aur050.py b046b9624fb2b2205f28df7f17a6c56f785f259db55e92f5168bf1c1c6885660  -
+aur050-fixtures:AUR-050/verify.py 1d9cdbc506e3aaa58ab665d5d33f946e6e6dd99d1f4f4dc2afeb04f5b8ce08b0  -
+aur051-fixtures:AUR-051/evaluate_fixture.py dc3641f15686526d46af252e5468c79676f203843bfa63d85d1187f722201e09  -
+
+Runbook and original staged input digests:
+a0893c8eaf860250ef35b8e2149ca2561fca556832b933e69a09ea00eb64962b  /Users/leo/Aurora_Data_v3/tasks/OVERNIGHT/AUR-OVERNIGHT runbook.pdf
+89f2dfb8c24a688ed39a64dcbf735f34c89a096fb7428dc118df023cf342bd57  integration.py
+53a3d4663f04f0c9e0128af3221924b2daedb949af8f7d6ca5908a4fb5d920d8  test_integration.py
+044cb34d1b711aa8e11155bd31b1f666fd2f0c8573b6d8db4857ad2fda7cc454  requirements.txt
+b046b9624fb2b2205f28df7f17a6c56f785f259db55e92f5168bf1c1c6885660  vendor/aur050.py
+1d9cdbc506e3aaa58ab665d5d33f946e6e6dd99d1f4f4dc2afeb04f5b8ce08b0  vendor/verify.py
+dc3641f15686526d46af252e5468c79676f203843bfa63d85d1187f722201e09  vendor/evaluate_fixture.py
+48ceb19992ff4a4b5b8d36296d771066eb4a8db04b4a6eeb004e605dd315b44d  logs/red.log
+
+Network-denial negative control (expected EPERM):
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import socket; s=socket.socket(); s.bind(("127.0.0.1",0))
+                                      ~~~~~~^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 1] Operation not permitted

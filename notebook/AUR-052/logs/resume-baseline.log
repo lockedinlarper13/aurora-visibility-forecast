@@ -1,0 +1,10 @@
+test_bridge_separates_scopes_and_matches_exact_fixture_keys (test_integration.IntegrationTests.test_bridge_separates_scopes_and_matches_exact_fixture_keys) ... ok
+test_component_allowlist_fails_closed (test_integration.IntegrationTests.test_component_allowlist_fails_closed) ... ok
+test_future_only_candidate_stays_missing_at_model_boundary (test_integration.IntegrationTests.test_future_only_candidate_stays_missing_at_model_boundary) ... ok
+test_model_stage_rejects_input (test_integration.IntegrationTests.test_model_stage_rejects_input) ... ok
+test_production_is_unimplemented (test_integration.IntegrationTests.test_production_is_unimplemented) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 36.807s
+
+OK

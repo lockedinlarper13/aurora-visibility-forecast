@@ -1,0 +1,68 @@
+INPUT verified /Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observations_2014-08-01_to_2025-08-02_cleaned.csv a411123264b2b5d364047cc47f417cc9310c9525d8866e6d03dbb69c5e636c21 columns=['obs_id', 'time_start', 'st_y', 'st_x']
+INPUT verified /Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observation_2014-08-01_to_2025-08-02_transformed.csv ef3df3cafc43e41c96b73750a4875595bd869b14aca91361ea6fe4a8a8fbc6ca columns=['obs_id', 'time_start', 'st_y', 'st_x', 'time_end', 'timestamp', 'raw_row_num', 'address_state', 'height_id', 'address_country', 'colors', 'sky_id', 'activities_id', 'types', 'on_going']
+{
+  "status": "AMENDED_LABEL_BLIND_PLANNING_NOT_FROZEN",
+  "primary": {
+    "reports": 21215,
+    "windows": 6411,
+    "cell_windows": 16543,
+    "rows": 82715,
+    "event_blocks": 350
+  },
+  "sensitivity": {
+    "full": {
+      "added_candidates": 6367,
+      "collision_groups": 127,
+      "removed": 139,
+      "retained_additions": 6228
+    },
+    "primary": {
+      "added_candidates": 4445,
+      "collision_groups": 96,
+      "removed": 106,
+      "retained_additions": 4339
+    }
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "rows": 20535,
+      "windows": 500,
+      "cell_windows": 4107,
+      "blocks": 1
+    },
+    {
+      "fold": 2,
+      "rows": 19455,
+      "windows": 1091,
+      "cell_windows": 3891,
+      "blocks": 1
+    },
+    {
+      "fold": 3,
+      "rows": 14245,
+      "windows": 1767,
+      "cell_windows": 2849,
+      "blocks": 116
+    },
+    {
+      "fold": 4,
+      "rows": 14240,
+      "windows": 1586,
+      "cell_windows": 2848,
+      "blocks": 116
+    },
+    {
+      "fold": 5,
+      "rows": 14240,
+      "windows": 1467,
+      "cell_windows": 2848,
+      "blocks": 116
+    }
+  ],
+  "runtime": {
+    "python": "3.13.18",
+    "pyarrow": "22.0.0"
+  },
+  "labels_module_imported": false
+}

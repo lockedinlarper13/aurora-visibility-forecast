@@ -1,0 +1,25 @@
+source-balance ledger sha256 at test time: e3798caea641b26c6d1467940117330249a78dd564473ae9afb8d271bf244da4  /Users/leo/Aurora_Prepublication/AUR-049/source-balance/result-extra/window_lead_coverage.csv
+test_label_never_materialised_from_file_that_contains_it (test_production.LabelExclusion.test_label_never_materialised_from_file_that_contains_it) ... ok
+test_label_projection_rejected_before_open (test_production.LabelExclusion.test_label_projection_rejected_before_open) ... ok
+test_no_labels_module (test_production.LabelExclusion.test_no_labels_module) ... ok
+test_projected_fields_exclude_label (test_production.LabelExclusion.test_projected_fields_exclude_label) ... ok
+test_gfs_selection_matches_source_balance_ledger (test_production.ProductionOutput.test_gfs_selection_matches_source_balance_ledger) ... ok
+test_knowability_on_every_row (test_production.ProductionOutput.test_knowability_on_every_row) ... ok
+test_original_cell_trace_values_match (test_production.ProductionOutput.test_original_cell_trace_values_match) ... 
+original-cell trace: 84 values/indicators equal; cloud=5.0, mlat=63.18085390804718
+ok
+test_schema_label_free_and_complete (test_production.ProductionOutput.test_schema_label_free_and_complete) ... ok
+test_geometry_uses_no_data_input (test_production.TimingCutoff.test_geometry_uses_no_data_input) ... ok
+test_gfs_half_hour_needs_both_endpoints_same_cycle_and_24h_limit (test_production.TimingCutoff.test_gfs_half_hour_needs_both_endpoints_same_cycle_and_24h_limit) ... ok
+test_gfs_init_plus_240_cutoff (test_production.TimingCutoff.test_gfs_init_plus_240_cutoff) ... ok
+test_kp_interval_end_cutoff (test_production.TimingCutoff.test_kp_interval_end_cutoff) ... ok
+test_kp_parser_skips_post_cutoff_lines_without_decoding (test_production.TimingCutoff.test_kp_parser_skips_post_cutoff_lines_without_decoding) ... ok
+test_measured_tag_equal_to_issue_used_one_minute_late_excluded (test_production.TimingCutoff.test_measured_tag_equal_to_issue_used_one_minute_late_excluded) ... ok
+test_rolling_window_excludes_future_and_half_coverage_rule (test_production.TimingCutoff.test_rolling_window_excludes_future_and_half_coverage_rule) ... ok
+test_ten_minute_fallback_boundary (test_production.TimingCutoff.test_ten_minute_fallback_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 41.050s
+
+OK
+exit 0

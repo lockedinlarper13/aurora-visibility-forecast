@@ -1,0 +1,18 @@
+test_geometry_uses_no_data_input (test_production.TimingCutoff.test_geometry_uses_no_data_input) ... ok
+test_gfs_half_hour_needs_both_endpoints_same_cycle_and_24h_limit (test_production.TimingCutoff.test_gfs_half_hour_needs_both_endpoints_same_cycle_and_24h_limit) ... ok
+test_gfs_init_plus_240_cutoff (test_production.TimingCutoff.test_gfs_init_plus_240_cutoff) ... ok
+test_kp_interval_end_cutoff (test_production.TimingCutoff.test_kp_interval_end_cutoff) ... ok
+test_kp_parser_skips_post_cutoff_lines_without_decoding (test_production.TimingCutoff.test_kp_parser_skips_post_cutoff_lines_without_decoding) ... ok
+test_measured_tag_equal_to_issue_used_one_minute_late_excluded (test_production.TimingCutoff.test_measured_tag_equal_to_issue_used_one_minute_late_excluded) ... ok
+test_rolling_window_excludes_future_and_half_coverage_rule (test_production.TimingCutoff.test_rolling_window_excludes_future_and_half_coverage_rule) ... ok
+test_ten_minute_fallback_boundary (test_production.TimingCutoff.test_ten_minute_fallback_boundary) ... ok
+test_label_never_materialised_from_file_that_contains_it (test_production.LabelExclusion.test_label_never_materialised_from_file_that_contains_it) ... ok
+test_label_projection_rejected_before_open (test_production.LabelExclusion.test_label_projection_rejected_before_open) ... ok
+test_no_labels_module (test_production.LabelExclusion.test_no_labels_module) ... ok
+test_projected_fields_exclude_label (test_production.LabelExclusion.test_projected_fields_exclude_label) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.030s
+
+OK
+exit 0

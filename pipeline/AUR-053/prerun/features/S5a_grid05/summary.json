@@ -1,0 +1,123 @@
+{
+  "cell_deg": 0.5,
+  "cell_windows": 17810,
+  "config": {
+    "delay": 240,
+    "kp": "nowcast",
+    "kp_years": "2020-2025",
+    "omni_start": "2020-12-01"
+  },
+  "gfs": {
+    "admitted_keys": 10776,
+    "admitted_manifests": [
+      {
+        "admitted_records": 8285,
+        "path": "/Users/leo/Aurora_Prepublication/AUR-049/coverage-readiness/endpoint_audit.jsonl",
+        "sha256": "7886f0793e5e0dfec804422d3eb4fcf59fca0b5baf07d9fbb225d98fa18a5982"
+      },
+      {
+        "admitted_records": 2434,
+        "path": "/Users/leo/Aurora_Prepublication/AUR-047b/b1-exec/admission_manifest.jsonl",
+        "sha256": "8e71e27de8300a0bbef4f4abff5cbdfb37fa17235ae92d3456bf75404db63646"
+      },
+      {
+        "admitted_records": 75,
+        "non_admitted_records": 60,
+        "path": "/Users/leo/Aurora_Prepublication/AUR-047b/b1-exec/data/manifest.jsonl",
+        "sha256": "617c6f7f03cd01bd17be97a32b98f451899562c280d44549c20192ef402a34c1"
+      }
+    ],
+    "bytes_hashed": 7995898900,
+    "messages_decoded": 9592,
+    "window_lead_cases_covered": 31740,
+    "window_lead_cases_missing": 315
+  },
+  "inputs": {
+    "cellwindows_sha256": "e26c453d0a362f9ec9bdfad0b8f606a190b7c25e6343a8da0935cdeb1290bbf6",
+    "geometry_sha256": "74e84821717cb58e7f6d0859906043cdb7a3046df0744eb5c90a2e2f17bda943"
+  },
+  "kp_files": [
+    {
+      "path": "raw/kp/Kp_nowcast/Kp_now2020.wdc",
+      "sha256": "33e73d4a17c4b7129a191b8138db52265ea24948e827b820a33ed0a9c7d80887",
+      "status": "used"
+    },
+    {
+      "path": "raw/kp/Kp_nowcast/Kp_now2021.wdc",
+      "sha256": "dedd55044d3c515320b43175e4b93fca77afe48a1aa9cecf3d1dc6dd9d9a3171",
+      "status": "used"
+    },
+    {
+      "path": "raw/kp/Kp_nowcast/Kp_now2022.wdc",
+      "sha256": "7929d16aa1a14d35dff6759c02367746438b09dd084fdc731a4052af5a7475a4",
+      "status": "used"
+    },
+    {
+      "path": "raw/kp/Kp_nowcast/Kp_now2023.wdc",
+      "sha256": "c5db8d0ac6423810dff2005da1a83fe392ab49e0766249f46a8281b3405921d9",
+      "status": "used"
+    },
+    {
+      "path": "raw/kp/Kp_nowcast/Kp_now2024.wdc",
+      "sha256": "1430ddc747c365602cc847c378f90e82453baea68163c55af3f4748ecc6bf9a6",
+      "status": "used"
+    },
+    {
+      "path": "raw/kp/Kp_nowcast/Kp_now2025.wdc",
+      "sha256": "9c9d220c10da7e5246b1f4aa71cd71a3a4d8d54a8bff1ee8202c83ad16ec68a9",
+      "status": "used"
+    }
+  ],
+  "kp_intervals_parsed": 16328,
+  "labels_module_imported": false,
+  "load_s": 41.0,
+  "missing_rows_by_feature": {
+    "ae": 0,
+    "ae_max_180": 0,
+    "ae_max_60": 0,
+    "b": 3319,
+    "bz": 3319,
+    "bz_mean_180": 2524,
+    "bz_mean_30": 3629,
+    "bz_mean_60": 3073,
+    "bz_min_180": 2524,
+    "bz_min_30": 3629,
+    "bz_min_60": 3073,
+    "cloud_left": 355,
+    "cloud_right": 355,
+    "density": 4887,
+    "density_mean_180": 4086,
+    "density_mean_30": 10073,
+    "density_mean_60": 7867,
+    "kp": 0,
+    "kp_change": 0,
+    "kp_previous_1": 0,
+    "kp_previous_2": 0,
+    "mlat": 45,
+    "mlt": 45,
+    "moon_elevation": 0,
+    "moon_illuminated_fraction": 0,
+    "newell_mean_180": 4312,
+    "newell_mean_60": 9765,
+    "pressure": 4887,
+    "pressure_mean_180": 4086,
+    "pressure_mean_30": 10073,
+    "pressure_mean_60": 7867,
+    "solar_elevation": 0,
+    "southward_bz_180": 2524,
+    "southward_bz_30": 3629,
+    "southward_bz_60": 3073,
+    "speed": 4887,
+    "speed_mean_180": 4086,
+    "speed_mean_30": 10073,
+    "speed_mean_60": 7867,
+    "sym_h": 0,
+    "sym_h_min_180": 0,
+    "sym_h_min_60": 0
+  },
+  "omni_files": 57,
+  "omni_first_file": "raw/omni/2020/omni_hro_1min_20201201_v01.cdf",
+  "rows": 89050,
+  "wall_s": 652.4,
+  "windows": 6411
+}

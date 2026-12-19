@@ -1,0 +1,14 @@
+++ date -u +%FT%TZ
+2026-12-07T20:53:27Z
+++ sandbox-exec -p '(version 1)(allow default)(deny network*)(deny file-write*)(allow file-write* (subpath "/Users/leo/Aurora_Prepublication/AUR-052"))' .clean-venv/bin/python -B verify_replays.py
+cf123eec9b8d9ac3eb6de8c05169722056020efcf69d332f5a2d9ada1693399b AUR-052.executed.ipynb
+345080e75992662df3a57293b0cd5ebf1e997f860a45c51bf6786fd732ac41a4 fixture_run/availability.fixture.json
+fa47cc03955a04c74e1d68a933cbe01e5e136d772d71c129cd467e7802cdc09c fixture_run/counts.fixture.csv
+899fa5bc45aedabaa1f8a74e20a02cc67cddd62e192f659d08ca345dc5f118ba fixture_run/evaluation.fixture.json
+20264fa16c24d3433198ece9f526e34e9d005f47a0cd58a40201ba9ff0de445e fixture_run/model_audit.fixture.json
+8edb683253a8799f8b406551540e9a08af300a530d896990039533ded76ff275 fixture_run/model_checks.fixture.json
+b95aa88c016f2ea19ff679f3f4f127ea5eeaedae86ed2be49e46a8cca35b6048 fixture_run/reliability.fixture.svg
+c665b97a2d93fde6ba0fa7d8b1713a2cf924e381904232169c1d6d38ce8546a4 fixture_run/runtime.fixture.json
+primary: verified 720 rows/lead over 15 blocks, delta -0.13350678388082432
+forward: verified 192 rows/lead over 4 blocks, delta -0.1174230486838499
+PASS: notebook, 7 products, two byte-identical runs, and independent saved-output checks

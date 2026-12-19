@@ -1,0 +1,27 @@
+(version 1)
+; AUR-054-real B8 package generator sandbox. Parameters (sandbox-exec -D): HERE (this folder), RUN (the AUR-053 run
+; directory, read-only), TIMELOG (AUR-053/logs/<run>.time.log, read-only).
+; Network denied; writes only inside HERE; content reads only HERE, RUN, TIMELOG, the frozen protocol.md and the
+; uv CPython runtime. Raw Aurorasaurus files, AUR-053 code, AUR-054 and every other path under /Users/leo are unreadable.
+(allow default)
+(deny network*)
+(deny file-write*)
+(allow file-write* (subpath (param "HERE")))
+(allow file-write-data (literal "/dev/null"))
+(deny file-read* (subpath "/Users/leo"))
+(allow file-read-metadata
+    (literal "/Users/leo")
+    (literal "/Users/leo/Aurora_Prepublication")
+    (literal "/Users/leo/Aurora_Prepublication/AUR-053")
+    (literal "/Users/leo/Aurora_Prepublication/AUR-053/logs")
+    (literal "/Users/leo/.local")
+    (literal "/Users/leo/.local/share")
+    (literal "/Users/leo/.local/share/uv")
+    (literal "/Users/leo/.local/share/uv/python"))
+(allow file-read*
+    (subpath (param "HERE"))
+    (subpath (param "RUN"))
+    (literal (param "TIMELOG"))
+    (literal "/Users/leo/Aurora_Prepublication/protocol.md")
+    (literal "/Users/leo/.local/share/uv/python/cpython-3.13-macos-aarch64-none")
+    (subpath "/Users/leo/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none"))

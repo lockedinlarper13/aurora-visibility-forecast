@@ -1,0 +1,12 @@
+(version 1)
+(allow default)
+(deny network*)
+(deny file-write*)
+(allow file-write-data file-write-create (literal "/Users/leo/Aurora_Prepublication/AUR-047/b2_windows.csv" "/Users/leo/Aurora_Prepublication/AUR-047/b2_counts_and_folds.json"))
+(deny file-read* (subpath "/Users/leo/Aurora_Prepublication" "/Users/leo/Aurora_Data_v3"))
+(allow file-read* (subpath "/Users/leo/Aurora_Prepublication/AUR-047" "/Users/leo/Aurora_Data_v3/.venv"))
+(allow file-read-metadata (literal "/Users/leo/Aurora_Prepublication" "/Users/leo/Aurora_Data_v3" "/Users/leo/Aurora_Data_v3/raw" "/Users/leo/Aurora_Data_v3/raw/aurorasaurus" "/Users/leo/Aurora_Data_v3/manifests"))
+(allow file-read* (literal
+  "/Users/leo/Aurora_Data_v3/manifests/manifest.csv"
+  "/Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observations_2014-08-01_to_2025-08-02_cleaned.csv"
+  "/Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observation_2014-08-01_to_2025-08-02_transformed.csv"))

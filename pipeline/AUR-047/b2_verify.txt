@@ -1,0 +1,9 @@
+PASS two sandboxed runs: byte-identical JSON and CSV
+b470490399771086df5a87ba60768defb97029e092a01ddeee38685b03ed8164  b2_counts_and_folds.json
+dd8d39baa511e1333277a4c298a0f28ddce6e4d1eb6f3be422bf13cf4f8c669d  b2_windows.csv
+INPUT verified /Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observations_2014-08-01_to_2025-08-02_cleaned.csv a411123264b2b5d364047cc47f417cc9310c9525d8866e6d03dbb69c5e636c21 columns=['obs_id', 'time_start', 'st_y', 'st_x']
+INPUT verified /Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observation_2014-08-01_to_2025-08-02_transformed.csv ef3df3cafc43e41c96b73750a4875595bd869b14aca91361ea6fe4a8a8fbc6ca columns=['obs_id', 'time_start', 'st_y', 'st_x', 'time_end', 'timestamp', 'raw_row_num', 'address_state', 'height_id', 'address_country', 'colors', 'sky_id', 'activities_id', 'types', 'on_going']
+PASS sandbox policy queries: deny inbound/outbound, project holdout paths, B1 read and shared writes (no packet or test file access)
+PASS independent sensitivity group counts (sorted groups, Decimal floor, UTC normalized keys)
+PASS independent planned counts and every primary time-window cell count; exact match with earlier no-dedup yearly counts
+PASS all block gaps, non-splitting, exact previous assignment agreement, row-greedy folds, and all rotations

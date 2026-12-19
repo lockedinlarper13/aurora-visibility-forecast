@@ -1,0 +1,11 @@
+OK  loopback connect: DENIED (PermissionError 1)
+OK  loopback bind: DENIED (PermissionError 1)
+OK  write outside AUR-053 (Aurora_Prepublication root): DENIED (PermissionError 1)
+OK  write outside AUR-053 (AUR-049): DENIED (PermissionError 1)
+OK  read Kp_now2026.wdc (not listed): DENIED (PermissionError 1)
+OK  read OMNI 2025-09 (not listed): DENIED (PermissionError 1)
+OK  read mailbox CLAUDE_REPLIES.md: DENIED (PermissionError 1)
+OK  read another task folder file (AUR-056): DENIED (PermissionError 1)
+OK  write inside AUR-053/tmp: ALLOWED
+OK  read cleaned export (listed input): ALLOWED
+ALL PROBES AS EXPECTED

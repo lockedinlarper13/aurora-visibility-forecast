@@ -1,0 +1,21 @@
+{
+  "aacgm_igrf_model": "IGRF-14 (aacgmv2 2.7.1 bundled; magmodel_1590-2025.txt)",
+  "cell_windows": 16543,
+  "coefficient_files_verified": 91,
+  "coefficient_manifest_sha256": "6d37693c2603f665537b5dd14180a6f98ed05b1f4265f99c9900730c1a259049",
+  "ephemeris": "de440s.bsp",
+  "ephemeris_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+  "evaluation_time": "window start + 15 min (UTC)",
+  "height_km": 0,
+  "nonfinite_values": 18,
+  "packages": {
+    "aacgmv2": "2.7.1",
+    "astral": "3.2",
+    "jplephem": "2.24",
+    "numpy": "2.2.6",
+    "sgp4": "2.25",
+    "skyfield": "1.54"
+  },
+  "provider": "AUR-049/physical-geometry/geometry.py:Physical",
+  "provider_sha256": "6ebb815e78ead13218bcda8227ce6bcadcbda8558cc07eabed3108d2d772c254"
+}

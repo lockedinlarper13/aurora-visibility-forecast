@@ -1,0 +1,60 @@
+2026-12-09T12:22:20Z START AUR-053-run-2026-12-09T12:22:20Z
+2026-12-09T12:22:20Z freeze gate passed: {'head': '2cae1f7769505c5bb0d8f899249a578426930792', 'protocol_frozen_commit': '2cae1f7769505c5bb0d8f899249a578426930792', 'protocol_sha256': 'a8c1def7cc26c834aab0d4a1c261e097d1ab7449c6ee124b318957ae9822923f', 'head_at_or_after_tag': True}
+2026-12-09T12:22:20Z code and input pins verified; prerun manifest 37 files verified
+2026-12-09T12:22:21Z label-blind reports loaded: 28645
+2026-12-09T12:22:21Z LABELS READ (first time): [('web_observations_2014-08-01_to_2025-08-02_cleaned.csv', 22280, {"'False'": 5912, "'True'": 16368}), ('web_observation_2014-08-01_to_2025-08-02_transformed.csv', 29870, {"'False'": 12441, "'True'": 17429})]
+2026-12-09T12:22:21Z [primary] assemble
+2026-12-09T12:22:26Z [primary] planned rows 82715, labelled 82715, positive 43935; label stats {'reports': 21215, 'reports_missing_outcome': 0, 'cellwindows': 16543, 'label_0': 7756, 'label_1': 8787, 'cellwindows_mixed': 327}
+2026-12-09T12:49:30Z [primary] models fitted: {"rows": 82715, "rows_without_evaluation": 0, "wall_s": 740.8}
+2026-12-09T12:49:35Z [primary] RESULT estimate=-0.0014389623578018635 interval=[-0.0051909913959060725, 0.005237964920142519] decision=inconclusive deltas=[0.0015433394264763845, -0.002603072817483964, -0.005831410704932804, 0.0005726677379715995, -0.0008763354310405337] (752 s)
+2026-12-09T12:49:37Z [primary/intersection] estimate=-0.0014389623578018635 interval=[-0.0051909913959060725, 0.005237964920142519] decision=inconclusive
+2026-12-09T12:49:37Z [S1a] assemble
+2026-12-09T12:49:47Z [S1a] planned rows 82715, labelled 82715, positive 43935; label stats {'reports': 21215, 'reports_missing_outcome': 0, 'cellwindows': 16543, 'label_0': 7756, 'label_1': 8787, 'cellwindows_mixed': 327}
+2026-12-09T13:51:58Z [S1a] models fitted: {"rows": 82715, "rows_without_evaluation": 0, "wall_s": 856.8}
+2026-12-09T13:52:02Z [S1a] RESULT estimate=-0.00023228850226959179 interval=[-0.004253013557404567, 0.007686764367330922] decision=inconclusive deltas=[0.0010810196922889678, -0.0002766513999111354, -0.0011925864367301885, 0.000182752350535354, -0.0009559767175309568] (872 s)
+2026-12-09T13:52:02Z [S1b] assemble
+2026-12-09T13:52:12Z [S1b] planned rows 82715, labelled 82715, positive 43935; label stats {'reports': 21215, 'reports_missing_outcome': 0, 'cellwindows': 16543, 'label_0': 7756, 'label_1': 8787, 'cellwindows_mixed': 327}
+2026-12-09T14:05:04Z [S1b] models fitted: {"rows": 82715, "rows_without_evaluation": 0, "wall_s": 770.9}
+2026-12-09T14:05:08Z [S1b] RESULT estimate=-0.00040384513648470766 interval=[-0.004273711308731387, 0.005532509827219032] decision=inconclusive deltas=[-0.00018848762067214355, 0.0009487926370482547, -0.002589774559584903, -0.0008435027162014227, 0.0006537465769866763] (786 s)
+2026-12-09T14:05:08Z [S2] assemble
+2026-12-09T14:05:13Z [S2] planned rows 63200, labelled 63200, positive 43935; label stats {'reports': 16770, 'reports_missing_outcome': 0, 'cellwindows': 12640, 'label_0': 3853, 'label_1': 8787, 'cellwindows_mixed': 214}
+2026-12-09T14:16:54Z [S2] models fitted: {"rows": 63200, "rows_without_evaluation": 0, "wall_s": 700.0}
+2026-12-09T14:16:59Z [S2] RESULT estimate=-0.0008759080313747114 interval=[-0.0040014072522113345, 0.0033456010879947006] decision=inconclusive deltas=[-0.008080520662993099, -0.002296456206800849, -0.0006073956121303518, 0.001201967750729575, 0.005402864574321167] (711 s)
+2026-12-09T14:16:59Z [S3] assemble
+2026-12-09T14:17:04Z [S3] planned rows 59140, labelled 59140, positive 24080; label stats {'reports': 14332, 'reports_missing_outcome': 0, 'cellwindows': 11828, 'label_0': 7012, 'label_1': 4816, 'cellwindows_mixed': 205}
+2026-12-09T14:42:49Z [S3] models fitted: {"rows": 59140, "rows_without_evaluation": 0, "wall_s": 608.3}
+2026-12-09T14:42:53Z [S3] RESULT estimate=-0.002437978560177033 interval=[-0.0064108602807817815, 0.0039428476164764525] decision=inconclusive deltas=[-0.0005830031289639226, -0.004638628820897288, -0.0007549698788586001, -0.004413209647284735, -0.0018000813248806198] (619 s)
+2026-12-09T14:42:53Z [S4a] assemble
+2026-12-09T14:42:59Z [S4a] planned rows 82715, labelled 81080, positive 42300; label stats {'reports': 21215, 'reports_missing_outcome': 0, 'cellwindows': 16543, 'label_0': 7756, 'label_1': 8460, 'cellwindows_mixed': 327, 'label_none': 327}
+2026-12-10T04:47:49Z [S4a] models fitted: {"rows": 82715, "rows_without_evaluation": 0, "wall_s": 836.1}
+2026-12-10T04:47:54Z [S4a] RESULT estimate=-0.0005578134972316342 interval=[-0.0040352035161676245, 0.005567929148910985] decision=inconclusive deltas=[0.0004631568575732996, 0.0004879118815181691, -0.002179856859515062, -0.0024872040960189617, 0.0009269247302843839] (23146 s)
+2026-12-10T04:47:54Z [S4b] assemble
+2026-12-10T04:48:00Z [S4b] planned rows 82715, labelled 81840, positive 42840; label stats {'reports': 21109, 'reports_missing_outcome': 0, 'cellwindows': 16543, 'label_0': 7800, 'label_1': 8568, 'cellwindows_mixed': 327, 'cellwindows_majority_tie': 175, 'label_none': 175}
+2026-12-10T05:03:19Z [S4b] models fitted: {"rows": 82715, "rows_without_evaluation": 0, "wall_s": 918.0}
+2026-12-10T05:03:24Z [S4b] RESULT estimate=-0.0019353164444019283 interval=[-0.00582067586770682, 0.002693400189843192] decision=inconclusive deltas=[-0.0013526862663516995, -0.005884335210485656, -0.0014721583215213975, -0.0024687659589829273, 0.0015013635353320388] (930 s)
+2026-12-10T05:03:24Z [S5a] assemble
+2026-12-10T05:03:34Z [S5a] planned rows 89050, labelled 89050, positive 48300; label stats {'reports': 21215, 'reports_missing_outcome': 0, 'cellwindows': 17810, 'label_0': 8150, 'label_1': 9660, 'cellwindows_mixed': 216}
+2026-12-10T05:22:10Z [S5a] models fitted: {"rows": 89050, "rows_without_evaluation": 0, "wall_s": 1114.5}
+2026-12-10T05:22:15Z [S5a] RESULT estimate=-0.002353496708854658 interval=[-0.0059979231454297946, 0.004106108338351505] decision=inconclusive deltas=[0.003200604894828068, -0.0035914081358413377, -0.0050760382652733525, -0.0024373424294873297, -0.0038632996084993388] (1131 s)
+2026-12-10T05:22:15Z [S5b] assemble
+2026-12-10T05:22:23Z [S5b] planned rows 74750, labelled 74750, positive 38470; label stats {'reports': 21215, 'reports_missing_outcome': 0, 'cellwindows': 14950, 'label_0': 7256, 'label_1': 7694, 'cellwindows_mixed': 491}
+2026-12-10T05:34:29Z [S5b] models fitted: {"rows": 74750, "rows_without_evaluation": 0, "wall_s": 724.8}
+2026-12-10T05:34:33Z [S5b] RESULT estimate=0.00018589507596668145 interval=[-0.0007494489985519836, 0.0018755012222546538] decision=inconclusive deltas=[0.0008569612522342424, 0.0004512578064112531, -0.003338326442560303, 0.0008302667510589442, 0.0021293160126892707] (738 s)
+2026-12-10T05:34:33Z [S6] assemble
+2026-12-10T05:34:42Z [S6] planned rows 82715, labelled 82715, positive 43935; label stats {'reports': 21215, 'reports_missing_outcome': 0, 'cellwindows': 16543, 'label_0': 7756, 'label_1': 8787, 'cellwindows_mixed': 327}
+2026-12-10T05:49:30Z [S6] models fitted: {"rows": 82715, "rows_without_evaluation": 0, "wall_s": 886.8}
+2026-12-10T05:49:35Z [S6] RESULT estimate=-0.0003062504956818068 interval=[-0.003473484472090422, 0.0042648982839503915] decision=inconclusive deltas=[-0.0012667510668479818, -0.0023498477566589234, -9.485396402380254e-05, 0.00024573111176521103, 0.0019344691973564628] (902 s)
+2026-12-10T05:49:35Z [S7] assemble
+2026-12-10T05:49:41Z [S7] planned rows 82360, labelled 82360, positive 43710; label stats {'reports': 21215, 'reports_missing_outcome': 0, 'cellwindows': 16543, 'label_0': 7756, 'label_1': 8787, 'cellwindows_mixed': 327}
+2026-12-10T06:05:47Z [S7] models fitted: {"rows": 82360, "rows_without_evaluation": 0, "wall_s": 965.5}
+2026-12-10T06:05:52Z [S7] RESULT estimate=-0.0007121134690137222 interval=[-0.0059617142133301495, 0.007094467264125581] decision=inconclusive deltas=[-0.0011095492764010416, 0.0029837715766087057, -0.0014142569347440727, -0.0027404570608159417, -0.0012800756497162607] (977 s)
+2026-12-10T06:05:52Z [S8] assemble
+2026-12-10T06:06:04Z [S8] planned rows 118055, labelled 118055, positive 62750; label stats {'reports': 28645, 'reports_missing_outcome': 0, 'cellwindows': 23611, 'label_1': 12550, 'label_0': 11061, 'cellwindows_mixed': 347}
+2026-12-10T06:21:45Z [S8] models fitted: {"rows": 118055, "rows_without_evaluation": 0, "wall_s": 939.9}
+2026-12-10T06:21:53Z [S8] RESULT estimate=-0.0010203838386174916 interval=[-0.003812466988140931, 0.0025129305136434815] decision=inconclusive deltas=[-0.0007538960222195487, -0.002408527256814333, -0.002372751489304386, -0.0007655424016080163, 0.0011987979768588266] (961 s)
+2026-12-10T06:21:53Z [S9] assemble
+2026-12-10T06:21:59Z [S9] planned rows 82715, labelled 82715, positive 43935; label stats {'reports': 21215, 'reports_missing_outcome': 0, 'cellwindows': 16543, 'label_0': 7756, 'label_1': 8787, 'cellwindows_mixed': 327}
+2026-12-10T06:23:25Z [S9] models fitted: {"rows": 82715, "rows_without_evaluation": 39550, "wall_s": 85.8}
+2026-12-10T06:23:27Z [S9] RESULT estimate=0.00470364850572762 interval=[-0.001851082607557297, 0.00855810906872824] decision=inconclusive deltas=[0.005108048036302872, 0.0048349902675387055, 0.008003114108402983, 0.002648724622305479, 0.002923365494088061] (94 s)
+2026-12-10T06:23:27Z results.json written and validated against AUR-054 schema aur054-results/1
+2026-12-10T06:23:27Z END AUR-053-run-2026-12-09T12:22:20Z runtime 32622.6 s

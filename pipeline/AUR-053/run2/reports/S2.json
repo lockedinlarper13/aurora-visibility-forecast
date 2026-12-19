@@ -1,0 +1,1670 @@
+{
+ "all_five_intersection": {
+  "issued": {
+   "denominator": 12640,
+   "fraction": 1.0,
+   "n": 12640
+  },
+  "planned": {
+   "denominator": 12640,
+   "fraction": 1.0,
+   "n": 12640
+  },
+  "scored": {
+   "denominator": 12640,
+   "fraction": 1.0,
+   "n": 12640
+  },
+  "verified": {
+   "denominator": 12640,
+   "fraction": 1.0,
+   "n": 12640
+  }
+ },
+ "analysis": {
+  "cell_deg": 1.0,
+  "cohort": {
+   "added_reports": 0,
+   "cell_windows": 12640,
+   "cleaned_reports": 16770,
+   "grid_deg": 1.0,
+   "name": "cleaned",
+   "period_start": "2021-01-01T00:00:00+00:00",
+   "reports": 16770,
+   "reports_in_period": 21215,
+   "windows": 4783
+  },
+  "event_blocks": 395,
+  "features": "prod",
+  "folds": [
+   {
+    "blocks": 1,
+    "cell_windows": 3440,
+    "fold": 1,
+    "rows": 17200,
+    "windows": 413
+   },
+   {
+    "blocks": 71,
+    "cell_windows": 2300,
+    "fold": 2,
+    "rows": 11500,
+    "windows": 536
+   },
+   {
+    "blocks": 107,
+    "cell_windows": 2300,
+    "fold": 3,
+    "rows": 11500,
+    "windows": 1255
+   },
+   {
+    "blocks": 108,
+    "cell_windows": 2300,
+    "fold": 4,
+    "rows": 11500,
+    "windows": 1291
+   },
+   {
+    "blocks": 108,
+    "cell_windows": 2300,
+    "fold": 5,
+    "rows": 11500,
+    "windows": 1288
+   }
+  ],
+  "id": "S2",
+  "label_rule": "any",
+  "label_stats": {
+   "cellwindows": 12640,
+   "cellwindows_mixed": 214,
+   "label_0": 3853,
+   "label_1": 8787,
+   "reports": 16770,
+   "reports_missing_outcome": 0
+  },
+  "labelled_rows": 63200,
+  "planned_rows": 63200,
+  "positive_rows": 43935,
+  "row_filter": null,
+  "rows_removed_by_filter": 0,
+  "split_mode": "rotation"
+ },
+ "by_lead": {
+  "120": {
+   "auc": {
+    "history": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.8060622434617877
+    },
+    "latest": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.8042774949698448
+    }
+   },
+   "baseline_skill": {
+    "climatology": {
+     "baseline_brier": 0.21379319481351172,
+     "model_brier": {
+      "history": 0.16301117156379952,
+      "latest": 0.16180920381306993
+     },
+     "n": 12640,
+     "skill": {
+      "history": 0.23752871691733934,
+      "latest": 0.24315082173586755
+     },
+     "undefined_reason": null
+    },
+    "geomagnetic": {
+     "baseline_brier": 0.18973199812083097,
+     "model_brier": {
+      "history": 0.16283992658669177,
+      "latest": 0.1616572139207949
+     },
+     "n": 12632,
+     "skill": {
+      "history": 0.14173714397406467,
+      "latest": 0.1479707401919449
+     },
+     "undefined_reason": null
+    }
+   },
+   "brier": {
+    "delta": 0.001201967750729575,
+    "history": 0.16301117156379952,
+    "latest": 0.16180920381306993,
+    "n": 12640
+   },
+   "calibration": {
+    "history": {
+     "clipped": 87,
+     "intercept": 0.21423300356337194,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.8904265040327073,
+     "undefined_reason": null
+    },
+    "latest": {
+     "clipped": 298,
+     "intercept": 0.21406506934396413,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.7775513758619316,
+     "undefined_reason": null
+    }
+   },
+   "counts": {
+    "issued": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "planned": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "scored": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "verified": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    }
+   },
+   "reliability": {
+    "history": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.32258064516129037,
+      "mean_probability": 0.2967376247757263,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.3204113924050633,
+      "positives": 405
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.3741496598639456,
+      "mean_probability": 0.3331802491075153,
+      "min_probability": 0.32258064516129037,
+      "n": 1264,
+      "observed_rate": 0.37341772151898733,
+      "positives": 472
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.4838709677419355,
+      "mean_probability": 0.42657674736192863,
+      "min_probability": 0.3741496598639456,
+      "n": 1264,
+      "observed_rate": 0.4200949367088608,
+      "positives": 531
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.5231689088191334,
+      "mean_probability": 0.5159931418361958,
+      "min_probability": 0.4838709677419355,
+      "n": 1264,
+      "observed_rate": 0.7262658227848101,
+      "positives": 918
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.6904761904761905,
+      "mean_probability": 0.6266513938450008,
+      "min_probability": 0.5231689088191334,
+      "n": 1264,
+      "observed_rate": 0.6542721518987342,
+      "positives": 827
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.8055555555555557,
+      "mean_probability": 0.7661951759973805,
+      "min_probability": 0.6904761904761905,
+      "n": 1264,
+      "observed_rate": 0.747626582278481,
+      "positives": 945
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.8853333333333333,
+      "mean_probability": 0.8342601158582931,
+      "min_probability": 0.8055555555555557,
+      "n": 1264,
+      "observed_rate": 0.867879746835443,
+      "positives": 1097
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9545923632610939,
+      "mean_probability": 0.9331166720372188,
+      "min_probability": 0.8853333333333333,
+      "n": 1264,
+      "observed_rate": 0.9137658227848101,
+      "positives": 1155
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.9545923632610939,
+      "mean_probability": 0.9545923632610939,
+      "min_probability": 0.9545923632610939,
+      "n": 1264,
+      "observed_rate": 0.9564873417721519,
+      "positives": 1209
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9767230425136015,
+      "min_probability": 0.9545923632610939,
+      "n": 1264,
+      "observed_rate": 0.9715189873417721,
+      "positives": 1228
+     }
+    ],
+    "latest": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.31092436974789917,
+      "mean_probability": 0.26512019659541297,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.30854430379746833,
+      "positives": 390
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.37359550561797755,
+      "mean_probability": 0.3503805395489817,
+      "min_probability": 0.31092436974789917,
+      "n": 1264,
+      "observed_rate": 0.4477848101265823,
+      "positives": 566
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.4626865671641791,
+      "mean_probability": 0.41311325795147236,
+      "min_probability": 0.37359550561797755,
+      "n": 1264,
+      "observed_rate": 0.45332278481012656,
+      "positives": 573
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.5818815331010454,
+      "mean_probability": 0.5263432866776236,
+      "min_probability": 0.4626865671641791,
+      "n": 1264,
+      "observed_rate": 0.5814873417721519,
+      "positives": 735
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.7326203208556151,
+      "mean_probability": 0.6502013930639509,
+      "min_probability": 0.5818815331010454,
+      "n": 1264,
+      "observed_rate": 0.685126582278481,
+      "positives": 866
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.8737373737373737,
+      "mean_probability": 0.8212807533359109,
+      "min_probability": 0.7326203208556151,
+      "n": 1264,
+      "observed_rate": 0.7492088607594937,
+      "positives": 947
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.9008264462809917,
+      "mean_probability": 0.8795441069447869,
+      "min_probability": 0.8737373737373737,
+      "n": 1264,
+      "observed_rate": 0.9161392405063291,
+      "positives": 1158
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9382716049382716,
+      "mean_probability": 0.918461252934184,
+      "min_probability": 0.9008264462809917,
+      "n": 1264,
+      "observed_rate": 0.9011075949367089,
+      "positives": 1139
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.9661016949152542,
+      "mean_probability": 0.9592478504239563,
+      "min_probability": 0.9382716049382716,
+      "n": 1264,
+      "observed_rate": 0.9525316455696202,
+      "positives": 1204
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9756936370544897,
+      "min_probability": 0.9661016949152542,
+      "n": 1264,
+      "observed_rate": 0.9564873417721519,
+      "positives": 1209
+     }
+    ]
+   }
+  },
+  "180": {
+   "auc": {
+    "history": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.7862775717059074
+    },
+    "latest": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.7999376984692751
+    }
+   },
+   "baseline_skill": {
+    "climatology": {
+     "baseline_brier": 0.21379319481351172,
+     "model_brier": {
+      "history": 0.16876227589498421,
+      "latest": 0.16335941132066306
+     },
+     "n": 12640,
+     "skill": {
+      "history": 0.21062840170290376,
+      "latest": 0.2358998542345616
+     },
+     "undefined_reason": null
+    },
+    "geomagnetic": {
+     "baseline_brier": 0.19480033567368726,
+     "model_brier": {
+      "history": 0.16861975281706004,
+      "latest": 0.1632030014003274
+     },
+     "n": 12632,
+     "skill": {
+      "history": 0.13439701100147317,
+      "latest": 0.16220369520455546
+     },
+     "undefined_reason": null
+    }
+   },
+   "brier": {
+    "delta": 0.005402864574321167,
+    "history": 0.16876227589498421,
+    "latest": 0.16335941132066306,
+    "n": 12640
+   },
+   "calibration": {
+    "history": {
+     "clipped": 39,
+     "intercept": 0.2036676119243312,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.9411227146526225,
+     "undefined_reason": null
+    },
+    "latest": {
+     "clipped": 186,
+     "intercept": 0.2019338944977462,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.8199908861260271,
+     "undefined_reason": null
+    }
+   },
+   "counts": {
+    "issued": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "planned": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "scored": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "verified": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    }
+   },
+   "reliability": {
+    "history": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.37174721189591076,
+      "mean_probability": 0.31196513348770566,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.3615506329113924,
+      "positives": 457
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.4,
+      "mean_probability": 0.3827180765392357,
+      "min_probability": 0.37174721189591076,
+      "n": 1264,
+      "observed_rate": 0.379746835443038,
+      "positives": 480
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.46808510638297873,
+      "mean_probability": 0.4488580186137126,
+      "min_probability": 0.4,
+      "n": 1264,
+      "observed_rate": 0.6020569620253164,
+      "positives": 761
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.5663716814159294,
+      "mean_probability": 0.5121515933166659,
+      "min_probability": 0.46808510638297873,
+      "n": 1264,
+      "observed_rate": 0.49683544303797467,
+      "positives": 628
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.7229437229437229,
+      "mean_probability": 0.6372027669756082,
+      "min_probability": 0.5663716814159294,
+      "n": 1264,
+      "observed_rate": 0.6985759493670886,
+      "positives": 883
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.7992700729927007,
+      "mean_probability": 0.7441045856568235,
+      "min_probability": 0.7229437229437229,
+      "n": 1264,
+      "observed_rate": 0.7966772151898734,
+      "positives": 1007
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.8571428571428571,
+      "mean_probability": 0.8182182398430276,
+      "min_probability": 0.7992700729927007,
+      "n": 1264,
+      "observed_rate": 0.7958860759493671,
+      "positives": 1006
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9194630872483222,
+      "mean_probability": 0.8783987376636153,
+      "min_probability": 0.8571428571428571,
+      "n": 1264,
+      "observed_rate": 0.9129746835443038,
+      "positives": 1154
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.958217270194986,
+      "mean_probability": 0.9399179517490802,
+      "min_probability": 0.9194630872483222,
+      "n": 1264,
+      "observed_rate": 0.932753164556962,
+      "positives": 1179
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9725231840789303,
+      "min_probability": 0.958217270194986,
+      "n": 1264,
+      "observed_rate": 0.9746835443037974,
+      "positives": 1232
+     }
+    ],
+    "latest": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.35714285714285715,
+      "mean_probability": 0.27104552857632175,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.31170886075949367,
+      "positives": 394
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.40753424657534243,
+      "mean_probability": 0.38150990179205313,
+      "min_probability": 0.35714285714285715,
+      "n": 1264,
+      "observed_rate": 0.4319620253164557,
+      "positives": 546
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.49056603773584917,
+      "mean_probability": 0.4279275789817395,
+      "min_probability": 0.40753424657534243,
+      "n": 1264,
+      "observed_rate": 0.495253164556962,
+      "positives": 626
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.6124031007751938,
+      "mean_probability": 0.5400618677476267,
+      "min_probability": 0.49056603773584917,
+      "n": 1264,
+      "observed_rate": 0.5585443037974683,
+      "positives": 706
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.754601226993865,
+      "mean_probability": 0.682452887432054,
+      "min_probability": 0.6124031007751938,
+      "n": 1264,
+      "observed_rate": 0.6795886075949367,
+      "positives": 859
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.8118279569892473,
+      "mean_probability": 0.7846259974569791,
+      "min_probability": 0.754601226993865,
+      "n": 1264,
+      "observed_rate": 0.8022151898734177,
+      "positives": 1014
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.8842105263157894,
+      "mean_probability": 0.8403538043228282,
+      "min_probability": 0.8118279569892473,
+      "n": 1264,
+      "observed_rate": 0.8583860759493671,
+      "positives": 1085
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9281437125748503,
+      "mean_probability": 0.9037336761477693,
+      "min_probability": 0.8842105263157894,
+      "n": 1264,
+      "observed_rate": 0.9121835443037974,
+      "positives": 1153
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.9664082687338501,
+      "mean_probability": 0.9478016931350757,
+      "min_probability": 0.9281437125748503,
+      "n": 1264,
+      "observed_rate": 0.9462025316455697,
+      "positives": 1196
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9780616035309856,
+      "min_probability": 0.9664082687338501,
+      "n": 1264,
+      "observed_rate": 0.9556962025316456,
+      "positives": 1208
+     }
+    ]
+   }
+  },
+  "30": {
+   "auc": {
+    "history": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.8238637989827067
+    },
+    "latest": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.8059196112653857
+    }
+   },
+   "baseline_skill": {
+    "climatology": {
+     "baseline_brier": 0.21379319481351172,
+     "model_brier": {
+      "history": 0.15348344709479123,
+      "latest": 0.1615639677577843
+     },
+     "n": 12640,
+     "skill": {
+      "history": 0.2820938607111779,
+      "latest": 0.24429789311715977
+     },
+     "undefined_reason": null
+    },
+    "geomagnetic": {
+     "baseline_brier": 0.18489325044454855,
+     "model_brier": {
+      "history": 0.15333290918952092,
+      "latest": 0.16139315784626268
+     },
+     "n": 12632,
+     "skill": {
+      "history": 0.17069493439671513,
+      "latest": 0.12710086788881347
+     },
+     "undefined_reason": null
+    }
+   },
+   "brier": {
+    "delta": -0.008080520662993099,
+    "history": 0.15348344709479123,
+    "latest": 0.1615639677577843,
+    "n": 12640
+   },
+   "calibration": {
+    "history": {
+     "clipped": 329,
+     "intercept": 0.1238754625120027,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.7952693053188576,
+     "undefined_reason": null
+    },
+    "latest": {
+     "clipped": 254,
+     "intercept": 0.15491002493229833,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.7413698872148645,
+     "undefined_reason": null
+    }
+   },
+   "counts": {
+    "issued": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "planned": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "scored": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "verified": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    }
+   },
+   "reliability": {
+    "history": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.296127562642369,
+      "mean_probability": 0.24913086130739542,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.31329113924050633,
+      "positives": 396
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.3904761904761905,
+      "mean_probability": 0.3384963163254314,
+      "min_probability": 0.296127562642369,
+      "n": 1264,
+      "observed_rate": 0.34572784810126583,
+      "positives": 437
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.5000000000000001,
+      "mean_probability": 0.42663120303169183,
+      "min_probability": 0.3904761904761905,
+      "n": 1264,
+      "observed_rate": 0.4430379746835443,
+      "positives": 560
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.611111111111111,
+      "mean_probability": 0.5511022296950552,
+      "min_probability": 0.5000000000000001,
+      "n": 1264,
+      "observed_rate": 0.5664556962025317,
+      "positives": 716
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.7706422018348624,
+      "mean_probability": 0.7042553030596571,
+      "min_probability": 0.611111111111111,
+      "n": 1264,
+      "observed_rate": 0.6985759493670886,
+      "positives": 883
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.875,
+      "mean_probability": 0.8262031835167746,
+      "min_probability": 0.7706422018348624,
+      "n": 1264,
+      "observed_rate": 0.8267405063291139,
+      "positives": 1045
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.9027149321266968,
+      "mean_probability": 0.8965077260834258,
+      "min_probability": 0.875,
+      "n": 1264,
+      "observed_rate": 0.8947784810126582,
+      "positives": 1131
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9495798319327731,
+      "mean_probability": 0.9356062839086289,
+      "min_probability": 0.9027149321266968,
+      "n": 1264,
+      "observed_rate": 0.9359177215189873,
+      "positives": 1183
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.9864864864864865,
+      "mean_probability": 0.9703760526617204,
+      "min_probability": 0.9495798319327731,
+      "n": 1264,
+      "observed_rate": 0.9651898734177216,
+      "positives": 1220
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9938741992408556,
+      "min_probability": 0.9864864864864865,
+      "n": 1264,
+      "observed_rate": 0.9620253164556962,
+      "positives": 1216
+     }
+    ],
+    "latest": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.2916666666666667,
+      "mean_probability": 0.26314628550834357,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.34572784810126583,
+      "positives": 437
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.38095238095238093,
+      "mean_probability": 0.33347336257469623,
+      "min_probability": 0.2916666666666667,
+      "n": 1264,
+      "observed_rate": 0.39794303797468356,
+      "positives": 503
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.4701492537313433,
+      "mean_probability": 0.41506042191565773,
+      "min_probability": 0.38095238095238093,
+      "n": 1264,
+      "observed_rate": 0.46914556962025317,
+      "positives": 593
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.6206896551724138,
+      "mean_probability": 0.5420331783975479,
+      "min_probability": 0.4701492537313433,
+      "n": 1264,
+      "observed_rate": 0.5806962025316456,
+      "positives": 734
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.7483443708609271,
+      "mean_probability": 0.6975367762720948,
+      "min_probability": 0.6206896551724138,
+      "n": 1264,
+      "observed_rate": 0.6083860759493671,
+      "positives": 769
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.8819875776397516,
+      "mean_probability": 0.8103497040264694,
+      "min_probability": 0.7483443708609271,
+      "n": 1264,
+      "observed_rate": 0.8267405063291139,
+      "positives": 1045
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.9219047619047619,
+      "mean_probability": 0.9067146868523738,
+      "min_probability": 0.8819875776397516,
+      "n": 1264,
+      "observed_rate": 0.8734177215189873,
+      "positives": 1104
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9547511312217195,
+      "mean_probability": 0.9427621271417614,
+      "min_probability": 0.9219047619047619,
+      "n": 1264,
+      "observed_rate": 0.9232594936708861,
+      "positives": 1167
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.9815303430079155,
+      "mean_probability": 0.9763258764603231,
+      "min_probability": 0.9547511312217195,
+      "n": 1264,
+      "observed_rate": 0.9636075949367089,
+      "positives": 1218
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9885642351406221,
+      "min_probability": 0.9815303430079155,
+      "n": 1264,
+      "observed_rate": 0.9628164556962026,
+      "positives": 1217
+     }
+    ]
+   }
+  },
+  "60": {
+   "auc": {
+    "history": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.8149666394546057
+    },
+    "latest": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.8080169898013992
+    }
+   },
+   "baseline_skill": {
+    "climatology": {
+     "baseline_brier": 0.21379319481351172,
+     "model_brier": {
+      "history": 0.15802741874815746,
+      "latest": 0.1603238749549583
+     },
+     "n": 12640,
+     "skill": {
+      "history": 0.26083980883487823,
+      "latest": 0.2500983247160594
+     },
+     "undefined_reason": null
+    },
+    "geomagnetic": {
+     "baseline_brier": 0.18546504016575677,
+     "model_brier": {
+      "history": 0.1578690995902708,
+      "latest": 0.1601677628935972
+     },
+     "n": 12632,
+     "skill": {
+      "history": 0.1487932202792639,
+      "latest": 0.13639916854168577
+     },
+     "undefined_reason": null
+    }
+   },
+   "brier": {
+    "delta": -0.002296456206800849,
+    "history": 0.15802741874815746,
+    "latest": 0.1603238749549583,
+    "n": 12640
+   },
+   "calibration": {
+    "history": {
+     "clipped": 1202,
+     "intercept": 0.22675863954523548,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.6515691150127774,
+     "undefined_reason": null
+    },
+    "latest": {
+     "clipped": 220,
+     "intercept": 0.21399877675650408,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.8116246375869911,
+     "undefined_reason": null
+    }
+   },
+   "counts": {
+    "issued": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "planned": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "scored": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "verified": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    }
+   },
+   "reliability": {
+    "history": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.3142857142857143,
+      "mean_probability": 0.2553057366582049,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.375,
+      "positives": 474
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.36271186440677966,
+      "mean_probability": 0.3409360790636042,
+      "min_probability": 0.3142857142857143,
+      "n": 1264,
+      "observed_rate": 0.32674050632911394,
+      "positives": 413
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.4559585492227978,
+      "mean_probability": 0.3931974106025836,
+      "min_probability": 0.36271186440677966,
+      "n": 1264,
+      "observed_rate": 0.4509493670886076,
+      "positives": 570
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.5679012345679012,
+      "mean_probability": 0.4967329503535376,
+      "min_probability": 0.4559585492227978,
+      "n": 1264,
+      "observed_rate": 0.5712025316455697,
+      "positives": 722
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.73828125,
+      "mean_probability": 0.6735550926096916,
+      "min_probability": 0.5679012345679012,
+      "n": 1264,
+      "observed_rate": 0.6811708860759493,
+      "positives": 861
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.847457627118644,
+      "mean_probability": 0.7905979024609837,
+      "min_probability": 0.73828125,
+      "n": 1264,
+      "observed_rate": 0.8069620253164557,
+      "positives": 1020
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.9336734693877551,
+      "mean_probability": 0.8902954779639446,
+      "min_probability": 0.847457627118644,
+      "n": 1264,
+      "observed_rate": 0.8852848101265823,
+      "positives": 1119
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9633507853403142,
+      "mean_probability": 0.945474743995319,
+      "min_probability": 0.9336734693877551,
+      "n": 1264,
+      "observed_rate": 0.930379746835443,
+      "positives": 1176
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.9921259842519685,
+      "mean_probability": 0.9812032419683995,
+      "min_probability": 0.9633507853403142,
+      "n": 1264,
+      "observed_rate": 0.9572784810126582,
+      "positives": 1210
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9995606608687065,
+      "min_probability": 0.9921259842519685,
+      "n": 1264,
+      "observed_rate": 0.9667721518987342,
+      "positives": 1222
+     }
+    ],
+    "latest": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.27984084880636606,
+      "mean_probability": 0.24766750021122774,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.37658227848101267,
+      "positives": 476
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.36363636363636365,
+      "mean_probability": 0.32891036812371877,
+      "min_probability": 0.27984084880636606,
+      "n": 1264,
+      "observed_rate": 0.3670886075949367,
+      "positives": 464
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.4594594594594595,
+      "mean_probability": 0.40269791162686625,
+      "min_probability": 0.36363636363636365,
+      "n": 1264,
+      "observed_rate": 0.4161392405063291,
+      "positives": 526
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.6101694915254238,
+      "mean_probability": 0.5373180688369864,
+      "min_probability": 0.4594594594594595,
+      "n": 1264,
+      "observed_rate": 0.5759493670886076,
+      "positives": 728
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.7647058823529411,
+      "mean_probability": 0.678850411415658,
+      "min_probability": 0.6101694915254238,
+      "n": 1264,
+      "observed_rate": 0.7207278481012658,
+      "positives": 911
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.8243243243243243,
+      "mean_probability": 0.8110639100530865,
+      "min_probability": 0.7647058823529411,
+      "n": 1264,
+      "observed_rate": 0.7776898734177216,
+      "positives": 983
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.9012345679012346,
+      "mean_probability": 0.8610701978410202,
+      "min_probability": 0.8243243243243243,
+      "n": 1264,
+      "observed_rate": 0.8583860759493671,
+      "positives": 1085
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9432624113475178,
+      "mean_probability": 0.9241446934678577,
+      "min_probability": 0.9012345679012346,
+      "n": 1264,
+      "observed_rate": 0.9414556962025317,
+      "positives": 1190
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.9641638225255973,
+      "mean_probability": 0.959292475605093,
+      "min_probability": 0.9432624113475178,
+      "n": 1264,
+      "observed_rate": 0.9588607594936709,
+      "positives": 1212
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9802478681181952,
+      "min_probability": 0.9641638225255973,
+      "n": 1264,
+      "observed_rate": 0.9588607594936709,
+      "positives": 1212
+     }
+    ]
+   }
+  },
+  "90": {
+   "auc": {
+    "history": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.803755893546701
+    },
+    "latest": {
+     "n": 12640,
+     "pair_denominator": 33856311,
+     "positives": 8787,
+     "undefined_reason": null,
+     "value": 0.8009609788851478
+    }
+   },
+   "baseline_skill": {
+    "climatology": {
+     "baseline_brier": 0.21379319481351172,
+     "model_brier": {
+      "history": 0.16171024580994833,
+      "latest": 0.1623176414220787
+     },
+     "n": 12640,
+     "skill": {
+      "history": 0.24361368961717644,
+      "latest": 0.2407726468390835
+     },
+     "undefined_reason": null
+    },
+    "geomagnetic": {
+     "baseline_brier": 0.1868391340429808,
+     "model_brier": {
+      "history": 0.16152268008312615,
+      "latest": 0.1621010952996773
+     },
+     "n": 12632,
+     "skill": {
+      "history": 0.13549866889251805,
+      "latest": 0.13240287624975133
+     },
+     "undefined_reason": null
+    }
+   },
+   "brier": {
+    "delta": -0.0006073956121303518,
+    "history": 0.16171024580994833,
+    "latest": 0.1623176414220787,
+    "n": 12640
+   },
+   "calibration": {
+    "history": {
+     "clipped": 212,
+     "intercept": 0.1905810163547833,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.8152478487514591,
+     "undefined_reason": null
+    },
+    "latest": {
+     "clipped": 235,
+     "intercept": 0.17640939067748546,
+     "n": 12640,
+     "positives": 8787,
+     "slope": 0.8009696541552056,
+     "undefined_reason": null
+    }
+   },
+   "counts": {
+    "issued": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "planned": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "scored": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    },
+    "verified": {
+     "denominator": 12640,
+     "fraction": 1.0,
+     "n": 12640
+    }
+   },
+   "reliability": {
+    "history": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.31025641025641026,
+      "mean_probability": 0.27009091981890426,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.3473101265822785,
+      "positives": 439
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.36363636363636365,
+      "mean_probability": 0.3311684914448222,
+      "min_probability": 0.31025641025641026,
+      "n": 1264,
+      "observed_rate": 0.39794303797468356,
+      "positives": 503
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.4833333333333333,
+      "mean_probability": 0.42572096832660866,
+      "min_probability": 0.36363636363636365,
+      "n": 1264,
+      "observed_rate": 0.4620253164556962,
+      "positives": 584
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.6091370558375635,
+      "mean_probability": 0.5510994639463694,
+      "min_probability": 0.4833333333333333,
+      "n": 1264,
+      "observed_rate": 0.5466772151898734,
+      "positives": 691
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.7445482866043613,
+      "mean_probability": 0.6521057609592785,
+      "min_probability": 0.6091370558375635,
+      "n": 1264,
+      "observed_rate": 0.7325949367088608,
+      "positives": 926
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.8532608695652174,
+      "mean_probability": 0.7897589335773935,
+      "min_probability": 0.7445482866043613,
+      "n": 1264,
+      "observed_rate": 0.7555379746835443,
+      "positives": 955
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.8928571428571429,
+      "mean_probability": 0.8703293119638452,
+      "min_probability": 0.8532608695652174,
+      "n": 1264,
+      "observed_rate": 0.8908227848101266,
+      "positives": 1126
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9583333333333334,
+      "mean_probability": 0.9322683722220537,
+      "min_probability": 0.8928571428571429,
+      "n": 1264,
+      "observed_rate": 0.8963607594936709,
+      "positives": 1133
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.9647058823529412,
+      "mean_probability": 0.9635339999534871,
+      "min_probability": 0.9583333333333334,
+      "n": 1264,
+      "observed_rate": 0.9572784810126582,
+      "positives": 1210
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9782744082611065,
+      "min_probability": 0.9647058823529412,
+      "n": 1264,
+      "observed_rate": 0.9651898734177216,
+      "positives": 1220
+     }
+    ],
+    "latest": [
+     {
+      "bin": 1,
+      "denominator": 12640,
+      "max_probability": 0.3005181347150259,
+      "mean_probability": 0.25656666199682737,
+      "min_probability": 0.0,
+      "n": 1264,
+      "observed_rate": 0.38449367088607594,
+      "positives": 486
+     },
+     {
+      "bin": 2,
+      "denominator": 12640,
+      "max_probability": 0.3963963963963964,
+      "mean_probability": 0.34335997658492423,
+      "min_probability": 0.3005181347150259,
+      "n": 1264,
+      "observed_rate": 0.3401898734177215,
+      "positives": 430
+     },
+     {
+      "bin": 3,
+      "denominator": 12640,
+      "max_probability": 0.4943820224719101,
+      "mean_probability": 0.44345175087139826,
+      "min_probability": 0.3963963963963964,
+      "n": 1264,
+      "observed_rate": 0.44462025316455694,
+      "positives": 562
+     },
+     {
+      "bin": 4,
+      "denominator": 12640,
+      "max_probability": 0.6226415094339622,
+      "mean_probability": 0.5520925640167808,
+      "min_probability": 0.4943820224719101,
+      "n": 1264,
+      "observed_rate": 0.6170886075949367,
+      "positives": 780
+     },
+     {
+      "bin": 5,
+      "denominator": 12640,
+      "max_probability": 0.7674418604651163,
+      "mean_probability": 0.6933269624377505,
+      "min_probability": 0.6226415094339622,
+      "n": 1264,
+      "observed_rate": 0.6629746835443038,
+      "positives": 838
+     },
+     {
+      "bin": 6,
+      "denominator": 12640,
+      "max_probability": 0.844,
+      "mean_probability": 0.7954607349304464,
+      "min_probability": 0.7674418604651163,
+      "n": 1264,
+      "observed_rate": 0.8267405063291139,
+      "positives": 1045
+     },
+     {
+      "bin": 7,
+      "denominator": 12640,
+      "max_probability": 0.9013157894736842,
+      "mean_probability": 0.8726483961697754,
+      "min_probability": 0.844,
+      "n": 1264,
+      "observed_rate": 0.8892405063291139,
+      "positives": 1124
+     },
+     {
+      "bin": 8,
+      "denominator": 12640,
+      "max_probability": 0.9436619718309859,
+      "mean_probability": 0.9332143399914999,
+      "min_probability": 0.9013157894736842,
+      "n": 1264,
+      "observed_rate": 0.872626582278481,
+      "positives": 1103
+     },
+     {
+      "bin": 9,
+      "denominator": 12640,
+      "max_probability": 0.9512820512820512,
+      "mean_probability": 0.9510719663307761,
+      "min_probability": 0.9436619718309859,
+      "n": 1264,
+      "observed_rate": 0.9454113924050633,
+      "positives": 1195
+     },
+     {
+      "bin": 10,
+      "denominator": 12640,
+      "max_probability": 1.0,
+      "mean_probability": 0.9749931535595064,
+      "min_probability": 0.9512820512820512,
+      "n": 1264,
+      "observed_rate": 0.9683544303797469,
+      "positives": 1224
+     }
+    ]
+   }
+  }
+ },
+ "lead_intervals": {
+  "120": {
+   "bootstrap": {
+    "attempted": 10000,
+    "blocks": 395,
+    "invalid": 0,
+    "seed": 20261206,
+    "valid": 10000
+   },
+   "interval_95": [
+    -0.0030222677309216235,
+    0.007607896052501245
+   ]
+  },
+  "180": {
+   "bootstrap": {
+    "attempted": 10000,
+    "blocks": 395,
+    "invalid": 0,
+    "seed": 20261206,
+    "valid": 10000
+   },
+   "interval_95": [
+    0.000424102303537367,
+    0.009526382041870651
+   ]
+  },
+  "30": {
+   "bootstrap": {
+    "attempted": 10000,
+    "blocks": 395,
+    "invalid": 0,
+    "seed": 20261206,
+    "valid": 10000
+   },
+   "interval_95": [
+    -0.012454718054394263,
+    -0.002612351186972438
+   ]
+  },
+  "60": {
+   "bootstrap": {
+    "attempted": 10000,
+    "blocks": 395,
+    "invalid": 0,
+    "seed": 20261206,
+    "valid": 10000
+   },
+   "interval_95": [
+    -0.00764614742379571,
+    0.0036578877980897465
+   ]
+  },
+  "90": {
+   "bootstrap": {
+    "attempted": 10000,
+    "blocks": 395,
+    "invalid": 0,
+    "seed": 20261206,
+    "valid": 10000
+   },
+   "interval_95": [
+    -0.0049103061536576705,
+    0.005396835710191109
+   ]
+  }
+ },
+ "primary": {
+  "bootstrap": {
+   "attempted": 10000,
+   "blocks": 395,
+   "invalid": 0,
+   "seed": 20261206,
+   "valid": 10000
+  },
+  "decision": "inconclusive",
+  "estimate": -0.0008759080313747114,
+  "interval_95": [
+   -0.0040014072522113345,
+   0.0033456010879947006
+  ],
+  "missing_leads": [],
+  "undefined_reason": null
+ },
+ "scope": "REAL development data (AUR-053); evaluator code = pinned AUR-051"
+}

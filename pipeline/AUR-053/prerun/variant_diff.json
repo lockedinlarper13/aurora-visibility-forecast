@@ -1,0 +1,24 @@
+{
+  "S1a_delay180": {
+    "all_other_columns_identical": true,
+    "rows": 82715,
+    "rows_differing_cloud_left": 7526,
+    "rows_differing_cloud_right": 7542,
+    "rows_differing_gfs_init_utc": 12839
+  },
+  "S1b_delay210": {
+    "all_other_columns_identical": true,
+    "rows": 82715,
+    "rows_differing_cloud_left": 3596,
+    "rows_differing_cloud_right": 3582,
+    "rows_differing_gfs_init_utc": 6159
+  },
+  "S6_kp_definitive": {
+    "all_other_columns_identical": true,
+    "rows": 82715,
+    "rows_differing_kp": 36419,
+    "rows_differing_kp_change": 56000,
+    "rows_differing_kp_previous_1": 37516,
+    "rows_differing_kp_previous_2": 38925
+  }
+}

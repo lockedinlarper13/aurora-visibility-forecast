@@ -1,0 +1,11 @@
+split,lead,model,selected_config_index,learning_rate,max_leaf_nodes,min_samples_leaf,l2_regularization,max_iter,mean_inner_log_loss,refit_iterations,calibration_method,calibration_negatives,calibration_positives,train_labelled,train_positives,failure
+forward,30,history,28,0.03,15,20,0.0,200,0.5210802999276634,200,isotonic,2280,2699,2931,1693,
+forward,30,latest,28,0.03,15,20,0.0,200,0.5146854783674041,200,isotonic,2280,2699,2931,1693,
+forward,60,history,20,0.03,63,100,1.0,200,0.5406864165432516,200,isotonic,2280,2699,2931,1693,
+forward,60,latest,28,0.03,15,20,0.0,200,0.5247041249027794,200,isotonic,2280,2699,2931,1693,
+forward,90,history,20,0.03,63,100,1.0,200,0.5467592875640204,200,isotonic,2280,2699,2931,1693,
+forward,90,latest,20,0.03,63,100,1.0,200,0.5398603133922119,200,isotonic,2280,2699,2931,1693,
+forward,120,history,28,0.03,15,20,0.0,200,0.5471284097638037,200,isotonic,2280,2699,2931,1693,
+forward,120,latest,28,0.03,15,20,0.0,200,0.545366169858622,200,isotonic,2280,2699,2931,1693,
+forward,180,history,28,0.03,15,20,0.0,200,0.5479915447924725,200,isotonic,2280,2699,2931,1693,
+forward,180,latest,28,0.03,15,20,0.0,200,0.5403674448847746,200,isotonic,2280,2699,2931,1693,

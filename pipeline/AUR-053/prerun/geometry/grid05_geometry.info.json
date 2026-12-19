@@ -1,0 +1,20 @@
+{
+  "cell_windows": 17810,
+  "centre": "south-west corner + cell_deg/2",
+  "coefficient_files_verified": 91,
+  "ephemeris_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+  "evaluation_time": "window start + 15 min (UTC)",
+  "height_km": 0,
+  "input_cellwindows_sha256": "e26c453d0a362f9ec9bdfad0b8f606a190b7c25e6343a8da0935cdeb1290bbf6",
+  "nonfinite_values": 18,
+  "packages": {
+    "aacgmv2": "2.7.1",
+    "astral": "3.2",
+    "jplephem": "2.24",
+    "numpy": "2.2.6",
+    "sgp4": "2.25",
+    "skyfield": "1.54"
+  },
+  "provider": "AUR-049/physical-geometry/geometry.py:Physical via stage_geometry.load_geometry (pinned)",
+  "stage_geometry_sha256": "c5932dca91523976273dd6705aea32370245c9054333b5abbb8e95b7bb56f962"
+}

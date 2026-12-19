@@ -1,0 +1,11 @@
+scope,split,lead_min,planned,issued,verified,scored,geomagnetic_matched
+synthetic_only,primary,30,720,720,720,720,603
+synthetic_only,primary,60,720,720,720,720,625
+synthetic_only,primary,90,720,720,720,720,606
+synthetic_only,primary,120,720,720,720,720,620
+synthetic_only,primary,180,720,720,720,720,610
+synthetic_only,forward,30,192,192,192,192,164
+synthetic_only,forward,60,192,192,192,192,169
+synthetic_only,forward,90,192,192,192,192,156
+synthetic_only,forward,120,192,192,192,192,174
+synthetic_only,forward,180,192,192,192,192,153

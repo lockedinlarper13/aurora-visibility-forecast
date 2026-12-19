@@ -1,0 +1,41 @@
+heads start 2026-12-09T07:11:32Z
+{"dispositions": {"head_ok": 2434}, "etag_mismatch": 0, "heads_ok": 2434, "identity_match": 2434, "last_modified_mismatch": 0, "objects": 2434, "run_errors": [], "size_mismatch": 0, "version_id_absent": 2434, "version_id_present": 0} mismatch rows: 0
+heads exit 0 end 2026-12-09T07:15:14Z
+audit start 2026-12-09T07:15:35Z
+{"charged_total_journal": 101717142, "dispositions": {"audit_match": 122}, "matched": 122, "matched_bytes": 101717142, "run_errors": [], "sample": 122}
+audit exit 0 end 2026-12-09T07:16:31Z
+admit start 2026-12-09T07:16:35Z
+admission rows 2434 sha256 8e71e27de8300a0bbef4f4abff5cbdfb37fa17235ae92d3456bf75404db63646
+admit exit 0 end 2026-12-09T07:16:39Z
+missing start 2026-12-09T07:16:43Z
+primary planned AWS-era messages lacking admitted bytes: 95
+fallback back=1: messages to try 15
+fallback back=2: messages to try 15
+fallback back=3: messages to try 10
+fallback back=4: messages to try 0
+{"errors": [], "n_errors": 0, "charged": 176874794}
+missing exit 0 end 2026-12-09T07:17:54Z
+coverage start 2026-12-09T07:18:03Z
+{
+ "planned_messages": 6765,
+ "message_status": {
+  "missing": 3255,
+  "admitted": 3510
+ },
+ "message_reasons": {
+  "missing:pre-AWS (archive starts 2021-01-01; NCAR not fetched, accepted gap)": 3235,
+  "missing:missing_index": 20,
+  "admitted:AUR-047b_checkpoint_journaled_receipt": 75,
+  "admitted:AUR-040_verified_receipt": 926,
+  "admitted:B1_new_fetch_journaled": 75,
+  "admitted:B1_admission_audit_match": 2434
+ },
+ "cases": 47010,
+ "case_status": {
+  "missing": 22740,
+  "admitted": 24270
+ },
+ "cases_missing_but_fallback_admitted": 0,
+ "windows": 3134
+}
+coverage exit 0 end 2026-12-09T07:18:08Z

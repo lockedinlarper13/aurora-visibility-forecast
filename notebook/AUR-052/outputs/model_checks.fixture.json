@@ -1,0 +1,10 @@
+{
+  "calibrator_fits": {
+    "isotonic": 10,
+    "platt": 50
+  },
+  "forward_rows": 960,
+  "grouped_inner_fits": 5400,
+  "primary_rows": 3600,
+  "run_pairs": 30
+}

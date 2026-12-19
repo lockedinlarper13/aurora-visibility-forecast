@@ -1,0 +1,54 @@
+Component licensing — draft deposit; not yet published
+
+Software (pipeline, evaluation, replay, table and figure code, notebook): MIT
+(license text below).
+
+Original derived data (cohort cell-window tables, event blocks and folds, feature
+tables as derived values, per-row analysis tables, model predictions, model
+audits, evaluation reports, results tables, number traces and figures):
+Creative Commons Attribution 4.0 International (CC BY 4.0). The governing legal
+text is https://creativecommons.org/licenses/by/4.0/legalcode ; SPDX identifier
+CC-BY-4.0. Attribute Leonardo Bertolucci, give the deposit title and DOI when
+assigned, link to the license and indicate changes.
+
+Third-party data are not relicensed by this deposit, and no CC BY license is
+asserted over third-party material:
+- Aurorasaurus web observations (MacDonald et al., Zenodo,
+  https://doi.org/10.5281/zenodo.16783265) are released under CC0 1.0. No raw
+  Aurorasaurus report is included; the deposit holds only aggregated, derived
+  cell-window values. The deposited Zenodo record metadata is reproduced as
+  provenance.
+- NOAA GFS forecasts are U.S. Government public-domain data. The GFS GRIB2
+  audit samples in pipeline/AUR-047b/b1-exec/data/ keep that status.
+- Index values carried inside the derived feature tables keep their providers'
+  terms: Kp (GFZ Data Services, https://doi.org/10.5880/Kp.0001, CC BY 4.0);
+  AE and SYM-H (World Data Center for Geomagnetism, Kyoto; AE
+  https://doi.org/10.17593/15031-54800), which WDC Kyoto provides for
+  scientific, non-commercial use with acknowledgment; OMNI solar-wind values
+  (NASA/GSFC Space Physics Data Facility, OMNIWeb). Users must follow those
+  terms and cite those sources.
+The frozen protocol and the manuscript files are reference material; the code
+and data licenses do not apply to manuscript prose. No third-party software or
+Python environment is redistributed; its own terms apply.
+
+MIT License
+
+Copyright (c) 2026 Leonardo Bertolucci
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

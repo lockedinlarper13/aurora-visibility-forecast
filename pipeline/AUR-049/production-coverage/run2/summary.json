@@ -1,0 +1,748 @@
+{
+  "b3_sha256": "81dfea6b6bd78077a03dd101d6fc47afb63bb1c0ff379be41e469a5a6264a7ce",
+  "cohort": {
+    "cohort": {
+      "added_reports": 4445,
+      "cell_windows": 16543,
+      "cleaned_reports": 16770,
+      "planned_rows": 82715,
+      "windows": 6411
+    },
+    "inputs": [
+      {
+        "columns": [
+          "obs_id",
+          "time_start",
+          "st_y",
+          "st_x"
+        ],
+        "path": "/Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observations_2014-08-01_to_2025-08-02_cleaned.csv",
+        "rows": 22280,
+        "sha256": "a411123264b2b5d364047cc47f417cc9310c9525d8866e6d03dbb69c5e636c21"
+      },
+      {
+        "columns": [
+          "obs_id",
+          "time_start",
+          "time_end",
+          "sky_id",
+          "st_y",
+          "st_x"
+        ],
+        "path": "/Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observation_2014-08-01_to_2025-08-02_transformed.csv",
+        "rows": 29870,
+        "sha256": "ef3df3cafc43e41c96b73750a4875595bd869b14aca91361ea6fe4a8a8fbc6ca"
+      }
+    ],
+    "labels_module_imported": false,
+    "outcome_column_loaded": false
+  },
+  "data_cutoff_exclusive_utc": "2025-08-03T00:00:00+00:00",
+  "feature_sets": {
+    "history_additions": [
+      "kp_previous_1",
+      "kp_previous_2",
+      "kp_change",
+      "bz_mean_30",
+      "bz_min_30",
+      "southward_bz_30",
+      "speed_mean_30",
+      "density_mean_30",
+      "pressure_mean_30",
+      "bz_mean_60",
+      "bz_min_60",
+      "southward_bz_60",
+      "speed_mean_60",
+      "density_mean_60",
+      "pressure_mean_60",
+      "bz_mean_180",
+      "bz_min_180",
+      "southward_bz_180",
+      "speed_mean_180",
+      "density_mean_180",
+      "pressure_mean_180",
+      "newell_mean_60",
+      "ae_max_60",
+      "sym_h_min_60",
+      "newell_mean_180",
+      "ae_max_180",
+      "sym_h_min_180"
+    ],
+    "latest_only": [
+      "bz",
+      "b",
+      "speed",
+      "density",
+      "pressure",
+      "ae",
+      "sym_h",
+      "kp",
+      "cloud_left",
+      "cloud_right",
+      "solar_elevation",
+      "moon_elevation",
+      "moon_illuminated_fraction",
+      "mlat",
+      "mlt"
+    ],
+    "n_history_additions": 27,
+    "n_latest_only": 15
+  },
+  "geometry": {
+    "aacgm_igrf_model": "IGRF-14 (aacgmv2 2.7.1 bundled; magmodel_1590-2025.txt)",
+    "cell_windows": 16543,
+    "coefficient_files_verified": 91,
+    "coefficient_manifest_sha256": "6d37693c2603f665537b5dd14180a6f98ed05b1f4265f99c9900730c1a259049",
+    "ephemeris": "de440s.bsp",
+    "ephemeris_sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2",
+    "evaluation_time": "window start + 15 min (UTC)",
+    "height_km": 0,
+    "nonfinite_values": 18,
+    "packages": {
+      "aacgmv2": "2.7.1",
+      "astral": "3.2",
+      "jplephem": "2.24",
+      "numpy": "2.2.6",
+      "sgp4": "2.25",
+      "skyfield": "1.54"
+    },
+    "provider": "AUR-049/physical-geometry/geometry.py:Physical",
+    "provider_sha256": "6ebb815e78ead13218bcda8227ce6bcadcbda8558cc07eabed3108d2d772c254"
+  },
+  "gfs": {
+    "admitted_keys": 10776,
+    "admitted_manifests": [
+      {
+        "admitted_records": 8285,
+        "path": "/Users/leo/Aurora_Prepublication/AUR-049/coverage-readiness/endpoint_audit.jsonl",
+        "sha256": "7886f0793e5e0dfec804422d3eb4fcf59fca0b5baf07d9fbb225d98fa18a5982"
+      },
+      {
+        "admitted_records": 2434,
+        "path": "/Users/leo/Aurora_Prepublication/AUR-047b/b1-exec/admission_manifest.jsonl",
+        "sha256": "8e71e27de8300a0bbef4f4abff5cbdfb37fa17235ae92d3456bf75404db63646"
+      },
+      {
+        "admitted_records": 75,
+        "non_admitted_records": 60,
+        "path": "/Users/leo/Aurora_Prepublication/AUR-047b/b1-exec/data/manifest.jsonl",
+        "sha256": "617c6f7f03cd01bd17be97a32b98f451899562c280d44549c20192ef402a34c1"
+      }
+    ],
+    "bytes_hashed": 7995898900,
+    "decoded_by_admission_origin": {
+      "AUR-049 endpoint_audit (journal)": 59,
+      "AUR-049 endpoint_audit (snapshot)": 7333,
+      "B1 admission (audit match)": 2135,
+      "B1 new journaled fetch": 65
+    },
+    "delay_minutes": 240,
+    "latest_init_used": "2025-07-31T18:00:00+00:00",
+    "latest_valid_time_used": "2025-08-01T01:00:00+00:00",
+    "messages_decoded": 9592,
+    "missing_rows_by_source_and_reason": {
+      "added|recorded_archive_gap:absent_in_complete_listing": 5,
+      "added|recorded_archive_gap:missing_index_head404": 50,
+      "cleaned|recorded_archive_gap:absent_in_complete_listing": 290,
+      "cleaned|recorded_archive_gap:absent_in_complete_listing+missing_index_head404": 10
+    },
+    "source_balance_diagnostic": {
+      "all=all": {
+        "added_minus_cleaned_pp": "-0.1928",
+        "exact": "-118925/616674",
+        "within_2pp": true
+      },
+      "lead=120": {
+        "added_minus_cleaned_pp": "-0.1928",
+        "exact": "-118925/616674",
+        "within_2pp": true
+      },
+      "lead=180": {
+        "added_minus_cleaned_pp": "-0.1928",
+        "exact": "-118925/616674",
+        "within_2pp": true
+      },
+      "lead=30": {
+        "added_minus_cleaned_pp": "-0.1928",
+        "exact": "-118925/616674",
+        "within_2pp": true
+      },
+      "lead=60": {
+        "added_minus_cleaned_pp": "-0.1928",
+        "exact": "-118925/616674",
+        "within_2pp": true
+      },
+      "lead=90": {
+        "added_minus_cleaned_pp": "-0.1928",
+        "exact": "-118925/616674",
+        "within_2pp": true
+      }
+    },
+    "window_lead_cases": {
+      "covered": 31740,
+      "missing": 315
+    }
+  },
+  "groups": {
+    "geometry_all": [
+      "solar_elevation",
+      "moon_elevation",
+      "moon_illuminated_fraction",
+      "mlat",
+      "mlt"
+    ],
+    "geometry_astronomical": [
+      "solar_elevation",
+      "moon_elevation",
+      "moon_illuminated_fraction"
+    ],
+    "geometry_geomagnetic": [
+      "mlat",
+      "mlt"
+    ],
+    "gfs_cloud": [
+      "cloud_left",
+      "cloud_right"
+    ],
+    "kp_history": [
+      "kp_previous_1",
+      "kp_previous_2",
+      "kp_change"
+    ],
+    "kp_latest": [
+      "kp"
+    ],
+    "omni_history": [
+      "bz_mean_30",
+      "bz_min_30",
+      "southward_bz_30",
+      "speed_mean_30",
+      "density_mean_30",
+      "pressure_mean_30",
+      "bz_mean_60",
+      "bz_min_60",
+      "southward_bz_60",
+      "speed_mean_60",
+      "density_mean_60",
+      "pressure_mean_60",
+      "bz_mean_180",
+      "bz_min_180",
+      "southward_bz_180",
+      "speed_mean_180",
+      "density_mean_180",
+      "pressure_mean_180",
+      "newell_mean_60",
+      "ae_max_60",
+      "sym_h_min_60",
+      "newell_mean_180",
+      "ae_max_180",
+      "sym_h_min_180"
+    ],
+    "omni_indices_latest": [
+      "ae",
+      "sym_h"
+    ],
+    "omni_solar_wind_latest": [
+      "bz",
+      "b",
+      "speed",
+      "density",
+      "pressure"
+    ],
+    "space_weather_all": [
+      "kp",
+      "kp_previous_1",
+      "kp_previous_2",
+      "kp_change",
+      "bz",
+      "b",
+      "speed",
+      "density",
+      "pressure",
+      "ae",
+      "sym_h",
+      "bz_mean_30",
+      "bz_min_30",
+      "southward_bz_30",
+      "speed_mean_30",
+      "density_mean_30",
+      "pressure_mean_30",
+      "bz_mean_60",
+      "bz_min_60",
+      "southward_bz_60",
+      "speed_mean_60",
+      "density_mean_60",
+      "pressure_mean_60",
+      "bz_mean_180",
+      "bz_min_180",
+      "southward_bz_180",
+      "speed_mean_180",
+      "density_mean_180",
+      "pressure_mean_180",
+      "newell_mean_60",
+      "ae_max_60",
+      "sym_h_min_60",
+      "newell_mean_180",
+      "ae_max_180",
+      "sym_h_min_180"
+    ],
+    "space_weather_latest_only": [
+      "kp",
+      "bz",
+      "b",
+      "speed",
+      "density",
+      "pressure",
+      "ae",
+      "sym_h"
+    ]
+  },
+  "kp": {
+    "files": [
+      {
+        "path": "raw/kp/Kp_nowcast/Kp_now2020.wdc",
+        "sha256": "33e73d4a17c4b7129a191b8138db52265ea24948e827b820a33ed0a9c7d80887"
+      },
+      {
+        "path": "raw/kp/Kp_nowcast/Kp_now2021.wdc",
+        "sha256": "dedd55044d3c515320b43175e4b93fca77afe48a1aa9cecf3d1dc6dd9d9a3171"
+      },
+      {
+        "path": "raw/kp/Kp_nowcast/Kp_now2022.wdc",
+        "sha256": "7929d16aa1a14d35dff6759c02367746438b09dd084fdc731a4052af5a7475a4"
+      },
+      {
+        "path": "raw/kp/Kp_nowcast/Kp_now2023.wdc",
+        "sha256": "c5db8d0ac6423810dff2005da1a83fe392ab49e0766249f46a8281b3405921d9"
+      },
+      {
+        "path": "raw/kp/Kp_nowcast/Kp_now2024.wdc",
+        "sha256": "1430ddc747c365602cc847c378f90e82453baea68163c55af3f4748ecc6bf9a6"
+      },
+      {
+        "path": "raw/kp/Kp_nowcast/Kp_now2025.wdc",
+        "sha256": "9c9d220c10da7e5246b1f4aa71cd71a3a4d8d54a8bff1ee8202c83ad16ec68a9"
+      }
+    ],
+    "intervals_parsed": 16328,
+    "last_interval_end_parsed": "2025-08-03T00:00:00+00:00"
+  },
+  "labels_module_imported": false,
+  "omni": {
+    "fields": {
+      "ae": {
+        "fill": 99999.0,
+        "units": "nT",
+        "var": "AE_INDEX"
+      },
+      "b": {
+        "fill": 9999.990234375,
+        "units": "nT",
+        "var": "F"
+      },
+      "by": {
+        "fill": 9999.990234375,
+        "units": "nT",
+        "var": "BY_GSM"
+      },
+      "bz": {
+        "fill": 9999.990234375,
+        "units": "nT",
+        "var": "BZ_GSM"
+      },
+      "density": {
+        "fill": 999.989990234375,
+        "units": "n/cc",
+        "var": "proton_density"
+      },
+      "pressure": {
+        "fill": 99.98999786376953,
+        "units": "nPa",
+        "var": "Pressure"
+      },
+      "speed": {
+        "fill": 99999.8984375,
+        "units": "km/s",
+        "var": "flow_speed"
+      },
+      "sym_h": {
+        "fill": 99999.0,
+        "units": "nT",
+        "var": "SYM_H"
+      }
+    },
+    "files": [
+      {
+        "path": "raw/omni/2020/omni_hro_1min_20201201_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "435c59953bf27052c9101282bc831b76e24993b59620d4d0b7ed7c0ea1254627"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20210101_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "43c8cc24ecbf5988fc68513d5391b5f54aed67e7f0eb609fbdf44f699cf3dbfd"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20210201_v01.cdf",
+        "records_in_file": 40320,
+        "records_used": 40320,
+        "sha256": "e1ccbe9e509a8c259ce3096e1b53e5c380526badb785708f8630f1b016ec338f"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20210301_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "b6352821cad19775980ad6c4dffc0ee45e5466c627e6256de7a38ccf8fba6fc1"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20210401_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "4045ff7694c3cba29514c24126a7e02d7154edf7913ecd55176458c0d03f6c08"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20210501_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "dce9f4601d0949e7fb5412acb67d019dc825fb9a7a0ee406929e54de9db2ab1e"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20210601_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "6ec99777f4c43e1d9c1094e6c64febd57ca24f46be7c1c736eaae664f87aa5d2"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20210701_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "c75ed31db04a27bffe900bffaf008f91c41a396a12647d4cf107b49a071a3b4a"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20210801_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "909aff84cefc3c61afeeef228bbf478706ad48ac2ce7717d97a03e952b6bc794"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20210901_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "76afe3f3a70bb747a696a57d2331f35d1487c6478ff70450d650c003bf74d9af"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20211001_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "820ef46070a92d70820c91c36c2a96a658ff501d8bb179880fc12d77ecc2de56"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20211101_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "be24ca2d6cd087a40f7ff462f875061d2b2865858b9cc883f0e0b11c486ddeba"
+      },
+      {
+        "path": "raw/omni/2021/omni_hro_1min_20211201_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "441c3237abd8186f16dab0a9136ccf5563ea5ead2b25fe14a017772f809e90f9"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20220101_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "87aebd576ff45250f54dc0d77b19c5432559d619bca06c0bab77b99ebf66aeed"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20220201_v01.cdf",
+        "records_in_file": 40320,
+        "records_used": 40320,
+        "sha256": "5ca6bd52353e0399ed28c77917dfb535846dcfdb9d64d95f49ee01c13d108007"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20220301_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "7f585a54fac8f6b71cfa83f648afd488cd57def9a7dc2ac420437bdfc3a3bd49"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20220401_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "d0d18f634d8ec42ceed39727cd8c7d0563f1937028ae8c9c0ec8408d73bd63c7"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20220501_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "f0c08d4beba4054cca605943851359c265727d8b4e2b36a2e3231966ddb237dd"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20220601_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "0dd0a3fd8e46b0045de400b2bec322bb54e2e94f5981eb761a81d81e708626d2"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20220701_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "5fb289c4f6839f55032a2e7bd00a45a66621a30456b0fcde39a0208fcbe37555"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20220801_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "4cf9282e1b7c7bf6df75c9be4e224baf624f37ca9eb3913cb69cbc713542c599"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20220901_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "fcf17908ef002ef38bbc9b25ece86cadaa779fb1d3f28ccba2e3c7d291f8b9f7"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20221001_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "041b370fde0caa2c0b940a6b9c5f840c9c1378cec28b1e9b003470f6742af499"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20221101_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "b06a34768bba019f20ecb07c8d0a0659c000830c4163cfa1ae2b179ad8d9f49f"
+      },
+      {
+        "path": "raw/omni/2022/omni_hro_1min_20221201_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "d187ad736392edeca0e83c58d26f1ef74f2ae5cafbb007ac52ba6b5c8ab33359"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20230101_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "c4a5ed9aaf8d24daf90a2e2af078bcb7442a41b2616205765ebe1889fc8d4723"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20230201_v01.cdf",
+        "records_in_file": 40320,
+        "records_used": 40320,
+        "sha256": "64947edc80f411bb78b8d910380baa7dfd4fa75529f6b70c541204f2bf1f1298"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20230301_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "04549d27d6fbbb68bfbfd6bcae71cca9b1ee02b275debd72fcb5fc1e5150e893"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20230401_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "128d5a84c323a8e2306bbc7fd329503b762988e13e0a8c0d24e07553fdc3448b"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20230501_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "868b7c77b1882678451320d516d630d840cd9f63d55e3d21d47671ebfe67a0af"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20230601_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "6c498c94891380fe0697e920e22368121c031c90251488763847114a291f7c0a"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20230701_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "eedba668d89950840e7d1e456cebcb9bdcecea2c480909451ea251f5d532ecce"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20230801_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "f5f989faf3be6d42dbc2d2137c209a3b59b00c029170edc601f06b675643d3ea"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20230901_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "8a20a18602c2c629fd69d3e582c6ffb9fa5cbef740d64e17a69991e2157f9edc"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20231001_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "7f405300249e9e2cfc0c87b2b97ad34a0c937a6205e8abed3bb9b68cc19796e4"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20231101_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "dab00398dbe823fefcce7e9591ec73884b617e1a74841ed25bee16e82bdaac0c"
+      },
+      {
+        "path": "raw/omni/2023/omni_hro_1min_20231201_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "d29ca46eb775f48d24bdff99700172f6de8e7fcf479e97633f61804b527b4716"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20240101_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "4d47fe5da3158933cfe5bd29fb904eef88c1acf7025381955f41a24996e25017"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20240201_v01.cdf",
+        "records_in_file": 41760,
+        "records_used": 41760,
+        "sha256": "57662bfecc54ed99cb3134c4ddc6d34741b2673af72e81249fa922f66fa0a70e"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20240301_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "ae9f0c87fbe3dd3d924f062c87c21fe20ad59200c7fd1b9d07c03b223327a2c1"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20240401_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "bd80d5fdaa9304a65c9f644c66746695dd572586e94d5ab921ce72245d39dddf"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20240501_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "43742c60c61168ed03ea9aa6241693336672e5ba93283371cd458b914c15bb02"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20240601_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "6e11f4d2975d4d3fbccb5ba9a7000ebf76be519df52cce40ff159089032da7aa"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20240701_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "7f22549b28e579b7728c5da3d2024e04b26a0c5aef8ea77b01c5f494b4a292b2"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20240801_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "216566821c6222f4b798458dd781d166509deec6ddba52a9a9455ef797832a25"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20240901_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "6bbfb93023d9a85a4f907085f85c610d30aa9fbe1cda8f5124fefc7beb60a43f"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20241001_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "2420476994e5132e349463e4fabcd6bdeebfd75aa781587f3c65aa053d8dde3d"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20241101_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "8807bfc0002a48b667c2587fea30b32d07ee4d660dccc5b422bcb9e3968990f6"
+      },
+      {
+        "path": "raw/omni/2024/omni_hro_1min_20241201_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "b2b1d0d7f497a57cc4447c6fb8d2fdf76073a77a3fdc3c3c2405f3ee3ad30b29"
+      },
+      {
+        "path": "raw/omni/2025/omni_hro_1min_20250101_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "e33601da50fc2979e925d98eed96c23c32a01b0df345c36fc0351a0c53d88748"
+      },
+      {
+        "path": "raw/omni/2025/omni_hro_1min_20250201_v01.cdf",
+        "records_in_file": 40320,
+        "records_used": 40320,
+        "sha256": "540ea70fe4531dab7dba0a0d48a9038349ff918d20bc714df18c89ad42b8ea49"
+      },
+      {
+        "path": "raw/omni/2025/omni_hro_1min_20250301_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "ce9a9bb1580630d0cb083f87cf246715e2602686000da65ff54dbaf3e1fc59e1"
+      },
+      {
+        "path": "raw/omni/2025/omni_hro_1min_20250401_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "ad812a2daaf6d00cf6f193dbb33bf7f76c3fb8a6c8b7a30fff3793e353eee3da"
+      },
+      {
+        "path": "raw/omni/2025/omni_hro_1min_20250501_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "7bc7367e4032f129aa4a31bd452d315533057eb0a26f3698674bc8e9352848f3"
+      },
+      {
+        "path": "raw/omni/2025/omni_hro_1min_20250601_v01.cdf",
+        "records_in_file": 43200,
+        "records_used": 43200,
+        "sha256": "a5490380acebc387228aef52dba211975a72bee9a25499f64202028cebec657c"
+      },
+      {
+        "path": "raw/omni/2025/omni_hro_1min_20250701_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 44640,
+        "sha256": "906b8f03f405439928777d89f06ded9d7f177a03bc5cb5bf2c6f16870aa5e11c"
+      },
+      {
+        "path": "raw/omni/2025/omni_hro_1min_20250801_v01.cdf",
+        "records_in_file": 44640,
+        "records_used": 2880,
+        "sha256": "55dd6b4597a2711fa3a37520d1d478b55f19ab6cd55173a59772552050470ef3"
+      }
+    ],
+    "last_minute_loaded": "2025-08-02T23:59:00+00:00"
+  },
+  "outcome_column_loaded": false,
+  "rows": {
+    "cell_windows": 16543,
+    "per_lead": {
+      "120": 16543,
+      "180": 16543,
+      "30": 16543,
+      "60": 16543,
+      "90": 16543
+    },
+    "per_year": {
+      "2021": 2175,
+      "2022": 3425,
+      "2023": 9055,
+      "2024": 51680,
+      "2025": 16380
+    },
+    "total": 82715,
+    "windows": 6411
+  },
+  "runtime": {
+    "cdflib": "1.3.16",
+    "eccodes": "2.50.1",
+    "numpy": "2.5.5",
+    "pyarrow": "22.0.0",
+    "python": "3.13.18"
+  },
+  "scope": "AUR-049 B3 production coverage: label-blind feature build on admitted inputs. NOT B6 evidence beyond coverage; NOT a model fit; no labels loaded."
+}

@@ -1,0 +1,3 @@
+Estimand,Estimate,95% lower,95% upper,Decision,Event blocks,Valid draws,Invalid draws,Undefined reason
+"Mean paired Brier difference, 5 leads",-0.00144,-0.00519,0.00524,inconclusive,350,10000,0,
+"Secondary: same estimand, cell-windows scored at all five leads",-0.00144,-0.00519,0.00524,inconclusive,350,10000,0,

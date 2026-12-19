@@ -1,0 +1,68 @@
+start_utc 2026-12-09T08:03:46Z
+{"stage": "cohort", "wall_s": 0.318, "peak_rss_bytes": 212860928}
+        0.36 real         0.31 user         0.03 sys
+           212860928  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               13993  page reclaims
+                  86  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 214  voluntary context switches
+                 264  involuntary context switches
+          5325322163  instructions retired
+          1297199756  cycles elapsed
+           184845032  peak memory footprint
+unable to perform conversion at 7.5, 100.5 0 km, 2022-01-14 15:15:00 using method 4 <AACGM_v2_Convert returned error code -1>. Recall that AACGMV2 is undefined near the equator.
+unable to perform conversion at 5.5, 116.5 0 km, 2023-02-24 13:15:00 using method 4 <AACGM_v2_Convert returned error code -1>. Recall that AACGMV2 is undefined near the equator.
+unable to perform conversion at 9.5, 6.5 0 km, 2024-05-09 21:15:00 using method 4 <AACGM_v2_Convert returned error code -1>. Recall that AACGMV2 is undefined near the equator.
+unable to perform conversion at -5.5, -42.5 0 km, 2024-05-11 20:15:00 using method 4 <AACGM_v2_Convert returned error code -1>. Recall that AACGMV2 is undefined near the equator.
+unable to perform conversion at 5.5, -2.5 0 km, 2024-07-16 19:15:00 using method 4 <AACGM_v2_Convert returned error code -1>. Recall that AACGMV2 is undefined near the equator.
+unable to perform conversion at 5.5, -2.5 0 km, 2024-07-16 19:45:00 using method 4 <AACGM_v2_Convert returned error code -1>. Recall that AACGMV2 is undefined near the equator.
+unable to perform conversion at 9.5, 8.5 0 km, 2024-08-26 08:15:00 using method 4 <AACGM_v2_Convert returned error code -1>. Recall that AACGMV2 is undefined near the equator.
+unable to perform conversion at -6.5, -35.5 0 km, 2024-10-07 01:45:00 using method 4 <AACGM_v2_Convert returned error code -1>. Recall that AACGMV2 is undefined near the equator.
+unable to perform conversion at 17.5, 8.5 0 km, 2024-11-09 17:15:00 using method 4 <AACGM_v2_Convert returned error code -1>. Recall that AACGMV2 is undefined near the equator.
+{"stage": "geometry", "wall_s": 40.326, "peak_rss_bytes": 66600960}
+       40.38 real        37.86 user         3.86 sys
+            66682880  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4571  page reclaims
+                 226  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 433  voluntary context switches
+               36249  involuntary context switches
+        602992200356  instructions retired
+        155786000634  cycles elapsed
+            46711384  peak memory footprint
+{"stage": "features", "wall_s": 370.201, "substages_s": {"load_kp_s": 0.016, "load_omni_s": 23.569, "gfs_select_s": 0.493, "gfs_decode_s": 146.725, "rows_s": 198.311, "write_s": 0.463}, "peak_rss_bytes": 528547840}
+      370.36 real       363.05 user         1.99 sys
+           533741568  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               56322  page reclaims
+                1595  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               13426  voluntary context switches
+                9784  involuntary context switches
+       7964987493873  instructions retired
+       1377613708236  cycles elapsed
+           577553416  peak memory footprint
+end_utc 2026-12-09T08:10:37Z

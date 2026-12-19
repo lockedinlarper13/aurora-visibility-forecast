@@ -1,0 +1,20 @@
+run_start_utc 2026-12-09T12:22:20Z
+    59129.05 real     89758.68 user       928.14 sys
+           682508288  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            12427592  page reclaims
+               29793  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               26009  voluntary context switches
+           101013754  involuntary context switches
+       1088852157257  instructions retired
+        242581194641  cycles elapsed
+           519996304  peak memory footprint
+run_end_utc 2026-12-10T06:23:27Z exit 0

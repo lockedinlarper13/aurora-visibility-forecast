@@ -1,0 +1,24 @@
+{
+ "attempts": 3001,
+ "cap": 2000000000,
+ "charged_by_phase": {
+  "audit": 101717142,
+  "msg": 75157652
+ },
+ "charged_new_bytes": 176874794,
+ "dispositions": {
+  "audit_match": 122,
+  "head_ok": 2584,
+  "not_found_404": 120,
+  "object_ok": 75,
+  "range_ok": 75,
+  "transport_error": 25
+ },
+ "first_start": "2026-12-09T07:11:32.776972+00:00",
+ "get_attempts": 274,
+ "get_body_bytes_received": 167575220,
+ "head_attempts": 2727,
+ "last_end": "2026-12-09T07:17:54.292787+00:00",
+ "open_reservations": 0,
+ "remaining": 1823125206
+}

@@ -1,0 +1,9 @@
+++ sandbox-exec -p '(version 1)(allow default)(deny network*)' uv --no-config --offline --no-python-downloads --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache pip install --no-deps --default-index https://pypi.org/simple --python .clean-venv/bin/python -r requirements.txt
+Using Python 3.13.18 environment at: .clean-venv
+Resolved 5 packages in 0.86ms
+Installed 5 packages in 25ms
+ + joblib==1.5.3
+ + numpy==2.4.2
+ + scikit-learn==1.8.0
+ + scipy==1.16.3
+ + threadpoolctl==3.6.0

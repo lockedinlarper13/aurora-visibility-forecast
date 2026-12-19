@@ -1,0 +1,8 @@
+{
+  "columns_compared": 85,
+  "features_identical": true,
+  "full_period_geometry_mismatches": 0,
+  "full_period_geometry_rows_compared_with_production": 16543,
+  "mismatched_columns": {},
+  "rows_compared": 82715
+}

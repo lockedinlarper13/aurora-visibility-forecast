@@ -1,0 +1,21 @@
+test_integration (unittest.loader._FailedTest.test_integration) ... ERROR
+
+======================================================================
+ERROR: test_integration (unittest.loader._FailedTest.test_integration)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_integration
+Traceback (most recent call last):
+  File "/Users/leo/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/lib/python3.13/unittest/loader.py", line 403, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/Users/leo/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/lib/python3.13/unittest/loader.py", line 346, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/Users/leo/Aurora_Prepublication/AUR-052/test_integration.py", line 8, in <module>
+    import integration as i
+ModuleNotFoundError: No module named 'integration'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

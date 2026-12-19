@@ -1,0 +1,15 @@
+{
+ "dispositions": {
+  "head_ok": 2434
+ },
+ "etag_mismatch": 0,
+ "heads_ok": 2434,
+ "identity_match": 2434,
+ "last_modified_mismatch": 0,
+ "mismatches": [],
+ "objects": 2434,
+ "run_errors": [],
+ "size_mismatch": 0,
+ "version_id_absent": 2434,
+ "version_id_present": 0
+}

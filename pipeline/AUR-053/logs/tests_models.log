@@ -1,0 +1,18 @@
+test_all_aur051_tests_pass_against_the_real_data_wrapper (test_aur053_models.AUR051SuiteThroughWrapper.test_all_aur051_tests_pass_against_the_real_data_wrapper) ... /Users/leo/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/lib/python3.13/unittest/case.py:606: ResourceWarning: unclosed file <_io.TextIOWrapper name='/dev/null' mode='w' encoding='utf-8'>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_rotation_and_forward_through_evaluator_and_aur054_schema (test_aur053_models.EndToEnd.test_rotation_and_forward_through_evaluator_and_aur054_schema) ... {"rows": 3600, "rows_without_evaluation": 0, "wall_s": 66.8}
+ok
+test_calibration_threshold_and_single_class (test_aur053_models.ModelTests.test_calibration_threshold_and_single_class) ... ok
+test_configs_identical_to_aur050_draw (test_aur053_models.ModelTests.test_configs_identical_to_aur050_draw) ... ok
+test_geomagnetic_baseline_complete_rows_only (test_aur053_models.ModelTests.test_geomagnetic_baseline_complete_rows_only) ... ok
+test_label_perturbations (test_aur053_models.ModelTests.test_label_perturbations) ... ok
+test_p1_group_indicators (test_aur053_models.ModelTests.test_p1_group_indicators) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 98.497s
+
+OK
+{"rows": 3600, "rows_without_evaluation": 2640, "wall_s": 8.8}
+exit 0

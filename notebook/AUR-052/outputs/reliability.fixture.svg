@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img">
+<title>SYNTHETIC FIXTURE ONLY — not forecast skill</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="26" font-family="sans-serif" font-size="17">SYNTHETIC FIXTURE ONLY — not forecast skill</text>
+<text x="20" y="50" font-family="sans-serif" font-size="13">Primary fixture reliability bins: blue = history; orange = latest</text>
+<text x="25" y="78" font-family="sans-serif" font-size="12">30 min</text>
+<rect x="25" y="85" width="116" height="116" fill="none" stroke="black"/>
+<path d="M25 201 L141 85" stroke="gray" stroke-dasharray="4 3"/>
+<circle cx="25.298" cy="199.389" r="3" fill="#1263aa"/>
+<circle cx="26.451" cy="197.778" r="3" fill="#1263aa"/>
+<circle cx="29.036" cy="196.167" r="3" fill="#1263aa"/>
+<circle cx="36.243" cy="191.333" r="3" fill="#1263aa"/>
+<circle cx="60.076" cy="162.333" r="3" fill="#1263aa"/>
+<circle cx="103.793" cy="126.889" r="3" fill="#1263aa"/>
+<circle cx="130.364" cy="94.667" r="3" fill="#1263aa"/>
+<circle cx="137.683" cy="91.444" r="3" fill="#1263aa"/>
+<circle cx="139.558" cy="85.000" r="3" fill="#1263aa"/>
+<circle cx="140.822" cy="85.000" r="3" fill="#1263aa"/>
+<circle cx="50.605" cy="165.556" r="3" fill="#bf5700"/>
+<circle cx="57.579" cy="175.222" r="3" fill="#bf5700"/>
+<circle cx="63.669" cy="152.667" r="3" fill="#bf5700"/>
+<circle cx="70.231" cy="165.556" r="3" fill="#bf5700"/>
+<circle cx="77.074" cy="152.667" r="3" fill="#bf5700"/>
+<circle cx="82.948" cy="141.389" r="3" fill="#bf5700"/>
+<circle cx="91.537" cy="136.556" r="3" fill="#bf5700"/>
+<circle cx="104.205" cy="117.222" r="3" fill="#bf5700"/>
+<circle cx="110.851" cy="120.444" r="3" fill="#bf5700"/>
+<circle cx="117.926" cy="102.722" r="3" fill="#bf5700"/>
+<text x="250" y="78" font-family="sans-serif" font-size="12">60 min</text>
+<rect x="250" y="85" width="116" height="116" fill="none" stroke="black"/>
+<path d="M250 201 L366 85" stroke="gray" stroke-dasharray="4 3"/>
+<circle cx="250.429" cy="201.000" r="3" fill="#1263aa"/>
+<circle cx="251.502" cy="201.000" r="3" fill="#1263aa"/>
+<circle cx="254.428" cy="196.167" r="3" fill="#1263aa"/>
+<circle cx="264.622" cy="180.056" r="3" fill="#1263aa"/>
+<circle cx="286.439" cy="165.556" r="3" fill="#1263aa"/>
+<circle cx="324.474" cy="123.667" r="3" fill="#1263aa"/>
+<circle cx="351.064" cy="101.111" r="3" fill="#1263aa"/>
+<circle cx="360.722" cy="89.833" r="3" fill="#1263aa"/>
+<circle cx="364.368" cy="86.611" r="3" fill="#1263aa"/>
+<circle cx="365.583" cy="85.000" r="3" fill="#1263aa"/>
+<circle cx="276.833" cy="168.778" r="3" fill="#bf5700"/>
+<circle cx="286.340" cy="157.500" r="3" fill="#bf5700"/>
+<circle cx="291.875" cy="162.333" r="3" fill="#bf5700"/>
+<circle cx="297.042" cy="165.556" r="3" fill="#bf5700"/>
+<circle cx="301.908" cy="152.667" r="3" fill="#bf5700"/>
+<circle cx="308.121" cy="141.389" r="3" fill="#bf5700"/>
+<circle cx="317.598" cy="134.944" r="3" fill="#bf5700"/>
+<circle cx="325.250" cy="120.444" r="3" fill="#bf5700"/>
+<circle cx="330.693" cy="112.389" r="3" fill="#bf5700"/>
+<circle cx="341.108" cy="114.000" r="3" fill="#bf5700"/>
+<text x="475" y="78" font-family="sans-serif" font-size="12">90 min</text>
+<rect x="475" y="85" width="116" height="116" fill="none" stroke="black"/>
+<path d="M475 201 L591 85" stroke="gray" stroke-dasharray="4 3"/>
+<circle cx="475.667" cy="201.000" r="3" fill="#1263aa"/>
+<circle cx="477.368" cy="197.778" r="3" fill="#1263aa"/>
+<circle cx="480.971" cy="192.944" r="3" fill="#1263aa"/>
+<circle cx="489.950" cy="184.889" r="3" fill="#1263aa"/>
+<circle cx="513.658" cy="168.778" r="3" fill="#1263aa"/>
+<circle cx="548.701" cy="118.833" r="3" fill="#1263aa"/>
+<circle cx="573.676" cy="97.889" r="3" fill="#1263aa"/>
+<circle cx="585.039" cy="94.667" r="3" fill="#1263aa"/>
+<circle cx="588.547" cy="88.222" r="3" fill="#1263aa"/>
+<circle cx="590.385" cy="85.000" r="3" fill="#1263aa"/>
+<circle cx="503.662" cy="168.778" r="3" fill="#bf5700"/>
+<circle cx="510.436" cy="154.278" r="3" fill="#bf5700"/>
+<circle cx="515.188" cy="159.111" r="3" fill="#bf5700"/>
+<circle cx="519.551" cy="163.944" r="3" fill="#bf5700"/>
+<circle cx="524.827" cy="168.778" r="3" fill="#bf5700"/>
+<circle cx="531.948" cy="139.778" r="3" fill="#bf5700"/>
+<circle cx="544.631" cy="134.944" r="3" fill="#bf5700"/>
+<circle cx="554.479" cy="120.444" r="3" fill="#bf5700"/>
+<circle cx="559.918" cy="114.000" r="3" fill="#bf5700"/>
+<circle cx="565.581" cy="105.944" r="3" fill="#bf5700"/>
+<text x="25" y="243" font-family="sans-serif" font-size="12">120 min</text>
+<rect x="25" y="250" width="116" height="116" fill="none" stroke="black"/>
+<path d="M25 366 L141 250" stroke="gray" stroke-dasharray="4 3"/>
+<circle cx="25.301" cy="364.389" r="3" fill="#1263aa"/>
+<circle cx="26.789" cy="366.000" r="3" fill="#1263aa"/>
+<circle cx="29.438" cy="359.556" r="3" fill="#1263aa"/>
+<circle cx="36.882" cy="353.111" r="3" fill="#1263aa"/>
+<circle cx="60.478" cy="325.722" r="3" fill="#1263aa"/>
+<circle cx="103.651" cy="290.278" r="3" fill="#1263aa"/>
+<circle cx="128.337" cy="262.889" r="3" fill="#1263aa"/>
+<circle cx="136.230" cy="258.056" r="3" fill="#1263aa"/>
+<circle cx="138.926" cy="250.000" r="3" fill="#1263aa"/>
+<circle cx="140.531" cy="250.000" r="3" fill="#1263aa"/>
+<circle cx="51.763" cy="340.222" r="3" fill="#bf5700"/>
+<circle cx="59.266" cy="327.333" r="3" fill="#bf5700"/>
+<circle cx="66.035" cy="322.500" r="3" fill="#bf5700"/>
+<circle cx="70.984" cy="322.500" r="3" fill="#bf5700"/>
+<circle cx="76.517" cy="322.500" r="3" fill="#bf5700"/>
+<circle cx="83.462" cy="309.611" r="3" fill="#bf5700"/>
+<circle cx="91.394" cy="304.778" r="3" fill="#bf5700"/>
+<circle cx="101.732" cy="285.444" r="3" fill="#bf5700"/>
+<circle cx="109.434" cy="272.556" r="3" fill="#bf5700"/>
+<circle cx="116.738" cy="272.556" r="3" fill="#bf5700"/>
+<text x="250" y="243" font-family="sans-serif" font-size="12">180 min</text>
+<rect x="250" y="250" width="116" height="116" fill="none" stroke="black"/>
+<path d="M250 366 L366 250" stroke="gray" stroke-dasharray="4 3"/>
+<circle cx="251.844" cy="366.000" r="3" fill="#1263aa"/>
+<circle cx="255.921" cy="361.167" r="3" fill="#1263aa"/>
+<circle cx="263.979" cy="353.111" r="3" fill="#1263aa"/>
+<circle cx="276.665" cy="343.444" r="3" fill="#1263aa"/>
+<circle cx="296.151" cy="311.222" r="3" fill="#1263aa"/>
+<circle cx="318.488" cy="293.500" r="3" fill="#1263aa"/>
+<circle cx="338.482" cy="280.611" r="3" fill="#1263aa"/>
+<circle cx="353.183" cy="262.889" r="3" fill="#1263aa"/>
+<circle cx="360.578" cy="256.444" r="3" fill="#1263aa"/>
+<circle cx="364.634" cy="251.611" r="3" fill="#1263aa"/>
+<circle cx="275.146" cy="337.000" r="3" fill="#bf5700"/>
+<circle cx="282.996" cy="327.333" r="3" fill="#bf5700"/>
+<circle cx="289.528" cy="335.389" r="3" fill="#bf5700"/>
+<circle cx="296.974" cy="319.278" r="3" fill="#bf5700"/>
+<circle cx="303.745" cy="308.000" r="3" fill="#bf5700"/>
+<circle cx="309.998" cy="301.556" r="3" fill="#bf5700"/>
+<circle cx="317.334" cy="295.111" r="3" fill="#bf5700"/>
+<circle cx="325.322" cy="301.556" r="3" fill="#bf5700"/>
+<circle cx="331.889" cy="283.833" r="3" fill="#bf5700"/>
+<circle cx="340.415" cy="270.944" r="3" fill="#bf5700"/>
+<text x="20" y="408" font-family="sans-serif" font-size="12">x: mean toy probability; y: toy outcome frequency (both axes 0–1)</text>
+</svg>

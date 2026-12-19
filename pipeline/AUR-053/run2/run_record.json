@@ -1,0 +1,983 @@
+{
+ "analyses": {
+  "S1a": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 4445,
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "grid_deg": 1.0,
+    "name": "primary",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prerun/features/S1a_delay180",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 4107,
+     "fold": 1,
+     "rows": 20535,
+     "windows": 500
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 3891,
+     "fold": 2,
+     "rows": 19455,
+     "windows": 1091
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2849,
+     "fold": 3,
+     "rows": 14245,
+     "windows": 1767
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 4,
+     "rows": 14240,
+     "windows": 1586
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 5,
+     "rows": 14240,
+     "windows": 1467
+    }
+   ],
+   "id": "S1a",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 16543,
+    "cellwindows_mixed": 327,
+    "label_0": 7756,
+    "label_1": 8787,
+    "reports": 21215,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 82715,
+   "planned_rows": 82715,
+   "positive_rows": 43935,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S1b": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 4445,
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "grid_deg": 1.0,
+    "name": "primary",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prerun/features/S1b_delay210",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 4107,
+     "fold": 1,
+     "rows": 20535,
+     "windows": 500
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 3891,
+     "fold": 2,
+     "rows": 19455,
+     "windows": 1091
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2849,
+     "fold": 3,
+     "rows": 14245,
+     "windows": 1767
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 4,
+     "rows": 14240,
+     "windows": 1586
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 5,
+     "rows": 14240,
+     "windows": 1467
+    }
+   ],
+   "id": "S1b",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 16543,
+    "cellwindows_mixed": 327,
+    "label_0": 7756,
+    "label_1": 8787,
+    "reports": 21215,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 82715,
+   "planned_rows": 82715,
+   "positive_rows": 43935,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S2": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 0,
+    "cell_windows": 12640,
+    "cleaned_reports": 16770,
+    "grid_deg": 1.0,
+    "name": "cleaned",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 16770,
+    "reports_in_period": 21215,
+    "windows": 4783
+   },
+   "event_blocks": 395,
+   "features": "prod",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 3440,
+     "fold": 1,
+     "rows": 17200,
+     "windows": 413
+    },
+    {
+     "blocks": 71,
+     "cell_windows": 2300,
+     "fold": 2,
+     "rows": 11500,
+     "windows": 536
+    },
+    {
+     "blocks": 107,
+     "cell_windows": 2300,
+     "fold": 3,
+     "rows": 11500,
+     "windows": 1255
+    },
+    {
+     "blocks": 108,
+     "cell_windows": 2300,
+     "fold": 4,
+     "rows": 11500,
+     "windows": 1291
+    },
+    {
+     "blocks": 108,
+     "cell_windows": 2300,
+     "fold": 5,
+     "rows": 11500,
+     "windows": 1288
+    }
+   ],
+   "id": "S2",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 12640,
+    "cellwindows_mixed": 214,
+    "label_0": 3853,
+    "label_1": 8787,
+    "reports": 16770,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 63200,
+   "planned_rows": 63200,
+   "positive_rows": 43935,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S3": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 3880,
+    "cell_windows": 11828,
+    "cleaned_reports": 10452,
+    "duration_exclusions": {
+     "negative_duration": 0,
+     "no_time_end": 0,
+     "over_30_min": 6883
+    },
+    "grid_deg": 1.0,
+    "name": "short30",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 14332,
+    "reports_in_period": 21215,
+    "windows": 5197
+   },
+   "event_blocks": 357,
+   "features": "prod",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 2825,
+     "fold": 1,
+     "rows": 14125,
+     "windows": 464
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 2405,
+     "fold": 2,
+     "rows": 12025,
+     "windows": 766
+    },
+    {
+     "blocks": 119,
+     "cell_windows": 2200,
+     "fold": 3,
+     "rows": 11000,
+     "windows": 1281
+    },
+    {
+     "blocks": 118,
+     "cell_windows": 2199,
+     "fold": 4,
+     "rows": 10995,
+     "windows": 1386
+    },
+    {
+     "blocks": 118,
+     "cell_windows": 2199,
+     "fold": 5,
+     "rows": 10995,
+     "windows": 1300
+    }
+   ],
+   "id": "S3",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 11828,
+    "cellwindows_mixed": 205,
+    "label_0": 7012,
+    "label_1": 4816,
+    "reports": 14332,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 59140,
+   "planned_rows": 59140,
+   "positive_rows": 24080,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S4a": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 4445,
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "grid_deg": 1.0,
+    "name": "primary",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prod",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 4107,
+     "fold": 1,
+     "rows": 20535,
+     "windows": 500
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 3891,
+     "fold": 2,
+     "rows": 19455,
+     "windows": 1091
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2849,
+     "fold": 3,
+     "rows": 14245,
+     "windows": 1767
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 4,
+     "rows": 14240,
+     "windows": 1586
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 5,
+     "rows": 14240,
+     "windows": 1467
+    }
+   ],
+   "id": "S4a",
+   "label_rule": "drop_mixed",
+   "label_stats": {
+    "cellwindows": 16543,
+    "cellwindows_mixed": 327,
+    "label_0": 7756,
+    "label_1": 8460,
+    "label_none": 327,
+    "reports": 21215,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 81080,
+   "planned_rows": 82715,
+   "positive_rows": 42300,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S4b": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 4339,
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "dedup_removed_reports": 106,
+    "grid_deg": 1.0,
+    "name": "dedup",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21109,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prod",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 4107,
+     "fold": 1,
+     "rows": 20535,
+     "windows": 500
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 3891,
+     "fold": 2,
+     "rows": 19455,
+     "windows": 1091
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2849,
+     "fold": 3,
+     "rows": 14245,
+     "windows": 1767
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 4,
+     "rows": 14240,
+     "windows": 1586
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 5,
+     "rows": 14240,
+     "windows": 1467
+    }
+   ],
+   "id": "S4b",
+   "label_rule": "majority",
+   "label_stats": {
+    "cellwindows": 16543,
+    "cellwindows_majority_tie": 175,
+    "cellwindows_mixed": 327,
+    "label_0": 7800,
+    "label_1": 8568,
+    "label_none": 175,
+    "reports": 21109,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 81840,
+   "planned_rows": 82715,
+   "positive_rows": 42840,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S5a": {
+   "cell_deg": 0.5,
+   "cohort": {
+    "added_reports": 4445,
+    "cell_windows": 17810,
+    "cleaned_reports": 16770,
+    "grid_deg": 0.5,
+    "name": "grid05",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prerun/features/S5a_grid05",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 4875,
+     "fold": 1,
+     "rows": 24375,
+     "windows": 500
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 4175,
+     "fold": 2,
+     "rows": 20875,
+     "windows": 1091
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2920,
+     "fold": 3,
+     "rows": 14600,
+     "windows": 1775
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2920,
+     "fold": 4,
+     "rows": 14600,
+     "windows": 1497
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2920,
+     "fold": 5,
+     "rows": 14600,
+     "windows": 1548
+    }
+   ],
+   "id": "S5a",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 17810,
+    "cellwindows_mixed": 216,
+    "label_0": 8150,
+    "label_1": 9660,
+    "reports": 21215,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 89050,
+   "planned_rows": 89050,
+   "positive_rows": 48300,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S5b": {
+   "cell_deg": 2.0,
+   "cohort": {
+    "added_reports": 4445,
+    "cell_windows": 14950,
+    "cleaned_reports": 16770,
+    "grid_deg": 2.0,
+    "name": "grid2",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prerun/features/S5b_grid2",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 3503,
+     "fold": 1,
+     "rows": 17515,
+     "windows": 1091
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 3254,
+     "fold": 2,
+     "rows": 16270,
+     "windows": 500
+    },
+    {
+     "blocks": 115,
+     "cell_windows": 2731,
+     "fold": 3,
+     "rows": 13655,
+     "windows": 1687
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2731,
+     "fold": 4,
+     "rows": 13655,
+     "windows": 1606
+    },
+    {
+     "blocks": 117,
+     "cell_windows": 2731,
+     "fold": 5,
+     "rows": 13655,
+     "windows": 1527
+    }
+   ],
+   "id": "S5b",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 14950,
+    "cellwindows_mixed": 491,
+    "label_0": 7256,
+    "label_1": 7694,
+    "reports": 21215,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 74750,
+   "planned_rows": 74750,
+   "positive_rows": 38470,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S6": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 4445,
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "grid_deg": 1.0,
+    "name": "primary",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prerun/features/S6_kp_definitive",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 4107,
+     "fold": 1,
+     "rows": 20535,
+     "windows": 500
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 3891,
+     "fold": 2,
+     "rows": 19455,
+     "windows": 1091
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2849,
+     "fold": 3,
+     "rows": 14245,
+     "windows": 1767
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 4,
+     "rows": 14240,
+     "windows": 1586
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 5,
+     "rows": 14240,
+     "windows": 1467
+    }
+   ],
+   "id": "S6",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 16543,
+    "cellwindows_mixed": 327,
+    "label_0": 7756,
+    "label_1": 8787,
+    "reports": 21215,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 82715,
+   "planned_rows": 82715,
+   "positive_rows": 43935,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S7": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 4445,
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "grid_deg": 1.0,
+    "name": "primary",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prod",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 4107,
+     "fold": 1,
+     "rows": 20535,
+     "windows": 500
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 3891,
+     "fold": 2,
+     "rows": 19455,
+     "windows": 1091
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2849,
+     "fold": 3,
+     "rows": 14245,
+     "windows": 1767
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 4,
+     "rows": 14240,
+     "windows": 1586
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 5,
+     "rows": 14240,
+     "windows": 1467
+    }
+   ],
+   "id": "S7",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 16543,
+    "cellwindows_mixed": 327,
+    "label_0": 7756,
+    "label_1": 8787,
+    "reports": 21215,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 82360,
+   "planned_rows": 82360,
+   "positive_rows": 43710,
+   "row_filter": "complete_case_gfs",
+   "rows_removed_by_filter": 355,
+   "split_mode": "rotation"
+  },
+  "S8": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 6367,
+    "cell_windows": 23611,
+    "cleaned_reports": 22278,
+    "grid_deg": 1.0,
+    "name": "full",
+    "period_start": "snapshot start",
+    "reports": 28645,
+    "reports_in_period": 28645,
+    "windows": 11998
+   },
+   "event_blocks": 791,
+   "features": "prerun/features/S8_full",
+   "folds": [
+    {
+     "blocks": 140,
+     "cell_windows": 4723,
+     "fold": 1,
+     "rows": 23615,
+     "windows": 1062
+    },
+    {
+     "blocks": 145,
+     "cell_windows": 4722,
+     "fold": 2,
+     "rows": 23610,
+     "windows": 1808
+    },
+    {
+     "blocks": 168,
+     "cell_windows": 4722,
+     "fold": 3,
+     "rows": 23610,
+     "windows": 3282
+    },
+    {
+     "blocks": 169,
+     "cell_windows": 4722,
+     "fold": 4,
+     "rows": 23610,
+     "windows": 2965
+    },
+    {
+     "blocks": 169,
+     "cell_windows": 4722,
+     "fold": 5,
+     "rows": 23610,
+     "windows": 2881
+    }
+   ],
+   "id": "S8",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 23611,
+    "cellwindows_mixed": 347,
+    "label_0": 11061,
+    "label_1": 12550,
+    "reports": 28645,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 118055,
+   "planned_rows": 118055,
+   "positive_rows": 62750,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  },
+  "S9": {
+   "blocks_crossing_forward_boundaries": [
+    285,
+    309
+   ],
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 4445,
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "grid_deg": 1.0,
+    "name": "primary",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prod",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 4107,
+     "fold": 1,
+     "rows": 20535,
+     "windows": 500
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 3891,
+     "fold": 2,
+     "rows": 19455,
+     "windows": 1091
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2849,
+     "fold": 3,
+     "rows": 14245,
+     "windows": 1767
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 4,
+     "rows": 14240,
+     "windows": 1586
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 5,
+     "rows": 14240,
+     "windows": 1467
+    }
+   ],
+   "forward_roles_rows": {
+    "calibrate": 24895,
+    "evaluate": 43165,
+    "train": 14655
+   },
+   "id": "S9",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 16543,
+    "cellwindows_mixed": 327,
+    "label_0": 7756,
+    "label_1": 8787,
+    "reports": 21215,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 82715,
+   "planned_rows": 82715,
+   "positive_rows": 43935,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "forward"
+  },
+  "primary": {
+   "cell_deg": 1.0,
+   "cohort": {
+    "added_reports": 4445,
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "grid_deg": 1.0,
+    "name": "primary",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+   },
+   "event_blocks": 350,
+   "features": "prod",
+   "folds": [
+    {
+     "blocks": 1,
+     "cell_windows": 4107,
+     "fold": 1,
+     "rows": 20535,
+     "windows": 500
+    },
+    {
+     "blocks": 1,
+     "cell_windows": 3891,
+     "fold": 2,
+     "rows": 19455,
+     "windows": 1091
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2849,
+     "fold": 3,
+     "rows": 14245,
+     "windows": 1767
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 4,
+     "rows": 14240,
+     "windows": 1586
+    },
+    {
+     "blocks": 116,
+     "cell_windows": 2848,
+     "fold": 5,
+     "rows": 14240,
+     "windows": 1467
+    }
+   ],
+   "id": "primary",
+   "label_rule": "any",
+   "label_stats": {
+    "cellwindows": 16543,
+    "cellwindows_mixed": 327,
+    "label_0": 7756,
+    "label_1": 8787,
+    "reports": 21215,
+    "reports_missing_outcome": 0
+   },
+   "labelled_rows": 82715,
+   "planned_rows": 82715,
+   "positive_rows": 43935,
+   "row_filter": null,
+   "rows_removed_by_filter": 0,
+   "split_mode": "rotation"
+  }
+ },
+ "code_sha256": {
+  "assemble.py": "9c9473c98dd30c3a159107b58bdcdc286a391fa2c642d399871aca57b3988f35",
+  "aur053.sb": "d447083c2933544d8f8b73a465b24e97ab2340773b1714c15de59b01d2d8e7c0",
+  "common.py": "3a230e55d30bc5025115415c12cff5d388356dff262ffdce477596e6defc392e",
+  "evaluate.py": "76a5ba521fbbfe1d4e6e3c76ae5aacce714f326f91500a9db537e132ae29ecc1",
+  "features.py": "a91dee749ff6b4f5701d8ea335a22b8f9729a676a545ecdd9c7d76f0edd01331",
+  "geometry_stage.py": "2fdcc8910c51683488ec79c8782f9f993c80bd7e393c5ff8cc616a43c4dc85ae",
+  "labels.py": "dc4b8d82f35bd468169b124cd27cc8342e3fe5744e20a3f5652811eaada1fe72",
+  "model_stage.py": "e5434401b24f7fedeb88d86e82c89578035f4cbac96129b911cbfa016205de20",
+  "prerun_cohorts.py": "51e292421b8b09cd1dea0ce1456414a4c8e62fac5e91db5c11329474e1441391",
+  "run_all.py": "3a8f21d88c93b09b911197aeb1aeeb5d930b03888c83166a31d189d92c31ca11",
+  "sbx.sh": "39b4f2c0b5ce063d70dd227215ab9e5b1cb60711c1f4e957f91404bc8df4ef59"
+ },
+ "dry_run_synthetic_labels": false,
+ "end_utc": "2026-12-10T06:23:27Z",
+ "freeze_gate": {
+  "head": "2cae1f7769505c5bb0d8f899249a578426930792",
+  "head_at_or_after_tag": true,
+  "protocol_frozen_commit": "2cae1f7769505c5bb0d8f899249a578426930792",
+  "protocol_sha256": "a8c1def7cc26c834aab0d4a1c261e097d1ab7449c6ee124b318957ae9822923f"
+ },
+ "input_pins_verified": {
+  "/Users/leo/Aurora_Data_v3/manifests/manifest.csv": "ae86035ae59199bc20607cfe51bb45776dd0a420770f2f85c905937bb8d3c112",
+  "/Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observation_2014-08-01_to_2025-08-02_transformed.csv": "ef3df3cafc43e41c96b73750a4875595bd869b14aca91361ea6fe4a8a8fbc6ca",
+  "/Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observations_2014-08-01_to_2025-08-02_cleaned.csv": "a411123264b2b5d364047cc47f417cc9310c9525d8866e6d03dbb69c5e636c21",
+  "/Users/leo/Aurora_Prepublication/AUR-047/b2_counts_and_folds.json": "b470490399771086df5a87ba60768defb97029e092a01ddeee38685b03ed8164",
+  "/Users/leo/Aurora_Prepublication/AUR-047/b2_windows.csv": "dd8d39baa511e1333277a4c298a0f28ddce6e4d1eb6f3be422bf13cf4f8c669d",
+  "/Users/leo/Aurora_Prepublication/AUR-049/b3.py": "81dfea6b6bd78077a03dd101d6fc47afb63bb1c0ff379be41e469a5a6264a7ce",
+  "/Users/leo/Aurora_Prepublication/AUR-049/production-coverage/pc_common.py": "c4fb79ca269d99ba1ea65dfd285736e9844a73bac7c7038df96a844131bedafd",
+  "/Users/leo/Aurora_Prepublication/AUR-049/production-coverage/run1/features.parquet": "3b26dc368fca029b228cab6539f546a47462892427596c7fecac4ec3f4523fe2",
+  "/Users/leo/Aurora_Prepublication/AUR-049/production-coverage/run1/provenance.parquet": "3bde24b93d89eec72b08aac2b47e3fce3e2b6b7d6abd8094df4df75274a28871",
+  "/Users/leo/Aurora_Prepublication/AUR-049/production-coverage/run1/work/geometry.csv": "5d77ada677e3147be5a71290c6b9888fb520b05481d43fbfb75647bd517d9f4a",
+  "/Users/leo/Aurora_Prepublication/AUR-049/production-coverage/stage_features.py": "72573defd4ad54f686f586620598ae6c542c9414bef461f83e6f825e1403842a",
+  "/Users/leo/Aurora_Prepublication/AUR-051/evaluate_fixture.py": "dc3641f15686526d46af252e5468c79676f203843bfa63d85d1187f722201e09",
+  "/Users/leo/Aurora_Prepublication/AUR-054/aur054/schema.py": "cb5f3c0b0d3de5b1885d811970751f1f7c8a53254071a9e727767ddc8221bf4f"
+ },
+ "label_inputs": [
+  {
+   "encodings": {
+    "'False'": 5912,
+    "'True'": 16368
+   },
+   "max_time_start_lt_cutoff": true,
+   "path": "/Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observations_2014-08-01_to_2025-08-02_cleaned.csv",
+   "rows": 22280,
+   "sha256": "a411123264b2b5d364047cc47f417cc9310c9525d8866e6d03dbb69c5e636c21"
+  },
+  {
+   "encodings": {
+    "'False'": 12441,
+    "'True'": 17429
+   },
+   "max_time_start_lt_cutoff": true,
+   "path": "/Users/leo/Aurora_Data_v3/raw/aurorasaurus/web_observation_2014-08-01_to_2025-08-02_transformed.csv",
+   "rows": 29870,
+   "sha256": "ef3df3cafc43e41c96b73750a4875595bd869b14aca91361ea6fe4a8a8fbc6ca"
+  }
+ ],
+ "prerun_manifest_sha256": "3ac9d1e62d792dde406a520b5c5a35a7bbf5983d7aabc066a191382e2944563d",
+ "run_id": "AUR-053-run-2026-12-09T12:22:20Z",
+ "runtime_s": 32622.6,
+ "start_utc": "2026-12-09T12:22:20Z",
+ "status": "DEVELOPMENT DATA ONLY - not confirmatory",
+ "workers": 12
+}

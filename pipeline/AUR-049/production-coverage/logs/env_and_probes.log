@@ -1,0 +1,15 @@
+started_utc 2026-12-09T07:56:56Z
+host Darwin 25.6.0 arm64; Apple M3 Pro; mem_bytes 19327352832
+aurora venv: python 3.13.18 numpy 2.5.5 pyarrow 22.0.0 cdflib 1.3.16 eccodes 2.50.0 2.50.0
++ sandbox_probe.py
+tcp_bind_loopback: denied
+tcp_connect_loopback: denied
+write_outside_folder: denied
+read_post_cutoff_kp_2026: denied
+read_post_cutoff_omni_2025_09: denied
+read_non_allowlisted_project_file: denied
+read_mailbox: denied
+write_inside_folder: allowed
+PROBES PASS
+probe exit 0
+finished_utc 2026-12-09T08:11:19Z

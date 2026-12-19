@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this dataset and its software, please cite this deposit."
+type: dataset
+title: "Forecasts of reported aurora visibility with history-aware and latest-only inputs: frozen protocol, data and code"
+version: "1.0.0-draft"
+doi: "[DOI]"
+authors:
+  - given-names: Leonardo
+    family-names: Bertolucci
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0005-1247-6422"
+    email: leonardobertolucci1027@gmail.com
+abstract: >-
+  Frozen analysis protocol (with its SHA-256), pipeline code, pinned environment records, label-blind derived
+  tables, per-row analysis tables, model audits, timestamped predictions, evaluation reports, results tables,
+  figures and figure scripts for a matched comparison of history-aware and latest-only probability forecasts
+  of reported aurora visibility at 30 to 180 minute leads, using Aurorasaurus citizen-science reports from
+  2021 to 2025 (development data), solar-wind and geomagnetic indices, GFS cloud forecasts and Sun, Moon and
+  magnetic-coordinate geometry. An offline replay regenerates every evaluation report and every results-table
+  number and figure from the deposited predictions. Raw inputs are referenced by DOI and by a file manifest
+  with SHA-256 values; no raw citizen-science report is included.
+keywords:
+  - aurora visibility
+  - probabilistic forecasting
+  - citizen science
+  - Aurorasaurus
+  - forecast verification
+  - data leakage
+  - reproducibility
+license: CC-BY-4.0

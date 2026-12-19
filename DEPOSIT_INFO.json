@@ -1,0 +1,31 @@
+{
+ "analyses_present": [
+  "primary",
+  "S1a",
+  "S1b",
+  "S2",
+  "S3",
+  "S4a",
+  "S4b",
+  "S5a",
+  "S5b",
+  "S6",
+  "S7",
+  "S8",
+  "S9"
+ ],
+ "b8_gate_overall": "PASS",
+ "b8_mode": "final",
+ "b8_out_name": "run2-final",
+ "build_mode": "final",
+ "doi": "[DOI]",
+ "fixture_plumbing_build": false,
+ "manuscript_included": true,
+ "model_refit_exercised": false,
+ "protocol_frozen_commit": "2cae1f7769505c5bb0d8f899249a578426930792",
+ "protocol_sha256": "a8c1def7cc26c834aab0d4a1c261e097d1ab7449c6ee124b318957ae9822923f",
+ "run_finished_exit0": true,
+ "run_name": "run2",
+ "snapshot_sha256": "caa794e7f5b8b89242fe3bec070f68bd68065c151fdff4f053f07b4b2d2f3d50",
+ "test_build_not_for_deposit": false
+}

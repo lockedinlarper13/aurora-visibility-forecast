@@ -1,0 +1,53 @@
+== AUR-054-real make_b8 mode=final run=/Users/leo/Aurora_Prepublication/AUR-053/run2
+== start 2026-12-10T06:23:44Z
+== time log: /Users/leo/Aurora_Prepublication/AUR-053/logs/run2.time.log
+run_start_utc 2026-12-09T12:22:20Z
+run_end_utc 2026-12-10T06:23:27Z exit 0
+== runtime
+Python 3.13.18 (main, Dec  1 2026, 15:46:40) [Clang 23.1.3 ]
+matplotlib 3.10.8 numpy 2.4.2
+== code hashes
+bb4b340476415c9d9153d01af568315fe691bd2845202ef7c85e2e93e056c7fa  make_b8.sh
+2d0500ff51f99f6928c9c93e9b7f5e811a82749604033e4dac00055fe8d93651  offline.sb
+9334f19046d7d6984167d2cee102c1501b5c91b84e26530c2a1518fcd58fe380  b8/__init__.py
+7a76b602c7eb3d7d3158fdd53ef4c1e05ea31909b91ef4e9846705c0320ed322  b8/adapter.py
+1f56d15f304d6481a80f985221533430db738f49f5abd0f0b5708d3148c83ba9  b8/gate_b8.py
+b3176e6da815b36b309431a744c981afdc79225a29b63708a519e0b7c3b3737f  b8/origin.py
+5e995cb7612cb7ad25103e81180d5b9fa1f8c9b69931b547c8ebee5de2dc4e6b  aur054/__init__.py
+719c4f2a358b3fa48da33272953298e7e59276a53d08efd74656181eaa57f1ac  aur054/build.py
+0018f92ac42561e03fe2a27e4614354d27f0fba5786d45b5ddbeb04256db7f9e  aur054/figures.py
+d49414430f8e8cbb3030452b1594f390fe3d1617f8ddbf81114d4b88a3861062  aur054/fmt.py
+cb5f3c0b0d3de5b1885d811970751f1f7c8a53254071a9e727767ddc8221bf4f  aur054/schema.py
+6645c050b1630a6787984f8bd5e76e065a14e35551908c0bf3de9a9278d15638  aur054/tables.py
+5803d022e6d84fa9c1dbe07f25b9b406459524871232ecf430b7f18a5c2f5b98  verify_trace.py
+== sandbox probes (all must be denied)
+network_connect: denied (PermissionError)
+loopback_bind: denied (PermissionError)
+write_into_run_dir: denied (PermissionError)
+write_outside_task: denied (PermissionError)
+write_scratch: denied (PermissionError)
+read_raw_aurorasaurus: denied (PermissionError)
+read_aur053_code: denied (PermissionError)
+read_aur054_original: denied (PermissionError)
+== adapter (twice; must be byte-identical)
+adapter: mode=final source=results.json present=13 not_in_run=[] rebuild_equals_results_json=True
+adapter: mode=final source=results.json present=13 not_in_run=[] rebuild_equals_results_json=True
+== build A -> /Users/leo/Aurora_Prepublication/AUR-054-real/out/run2-final
+REAL: 33 outputs, 1904 traced numbers, results sha256 87fbf24df0e0ea7afd3f539feb286119d070dc683aacd44ab085c64350c0b942
+== build B -> /Users/leo/Aurora_Prepublication/AUR-054-real/.build/rerun/run2-final (separate process)
+REAL: 33 outputs, 1904 traced numbers, results sha256 87fbf24df0e0ea7afd3f539feb286119d070dc683aacd44ab085c64350c0b942
+== Gate B8 self-check
+G1: 92 checks, 0 errors
+G2: 8 checks, 0 errors
+G3: 48 checks, 0 errors
+G4: 503 checks, 0 errors
+G5: 3809 checks, 0 errors
+G6: 76 checks, 0 errors
+G7: 234 checks, 0 errors
+G8: 6 checks, 0 errors
+G9: 37 checks, 0 errors
+G10: 2 checks, 0 errors
+GATE B8: PASS
+== outputs: 38 files in /Users/leo/Aurora_Prepublication/AUR-054-real/out/run2-final
+== end 2026-12-10T06:24:15Z
+make_b8: OK (final) -> /Users/leo/Aurora_Prepublication/AUR-054-real/out/run2-final

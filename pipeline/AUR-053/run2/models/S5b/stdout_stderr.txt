@@ -1,0 +1,3 @@
+{"rows": 74750, "rows_without_evaluation": 0, "wall_s": 724.8}
+
+--- stderr ---

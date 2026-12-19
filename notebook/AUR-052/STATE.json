@@ -1,0 +1,9 @@
+{
+  "task": "AUR-052 / B5",
+  "status": "local_fixture_verified",
+  "hosted_colab": "not_run; no hosted authentication authorized",
+  "production": "not implemented; B1, B2, B3 and B6 are outside this fixture run and not cleared here",
+  "local_runtime": "CPython 3.13.18, Darwin-arm64, clean pinned virtual environment; network denied",
+  "evidence": ["AUR-052.executed.ipynb", "outputs/", "AUDIT.md", "logs/", "SHA256SUMS"],
+  "commit_or_tag_created": false
+}

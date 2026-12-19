@@ -1,0 +1,36 @@
++++ .venv/bin/python -B -c 'import sys;print(sys._base_executable)'
+++ py=/Users/leo/.local/share/uv/python/cpython-3.13-macos-aarch64-none/bin/python3.13
+++ sandbox-exec -p '(version 1)(allow default)(deny network*)' uv --offline --no-python-downloads --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache venv --python /Users/leo/.local/share/uv/python/cpython-3.13-macos-aarch64-none/bin/python3.13 .clean-venv
+Using CPython 3.13.18 interpreter at: /Users/leo/.local/share/uv/python/cpython-3.13-macos-aarch64-none/bin/python3.13
+Creating virtual environment at: .clean-venv
+Activate with: source .clean-venv/bin/activate
+++ sandbox-exec -p '(version 1)(allow default)(deny network*)' uv --offline --no-python-downloads --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache pip install --python .clean-venv/bin/python -r requirements.txt
+Using Python 3.13.18 environment at: .clean-venv
+error: No solution found when resolving dependencies
+  cause: Because numpy==2.4.2 needs to be downloaded from a registry and you require numpy==2.4.2, we can conclude that your requirements are unsatisfiable.
+
+hint: Packages were unavailable because the network was disabled. When the network is disabled, registry packages may only be read from the cache.
+++ .clean-venv/bin/python -B -c 'import integration; print(integration.check_runtime())'
+Traceback (most recent call last):
+  File "/Users/leo/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/lib/python3.13/importlib/metadata/__init__.py", line 407, in from_name
+    return next(iter(cls.discover(name=name)))
+StopIteration
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import integration; print(integration.check_runtime())
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/leo/Aurora_Prepublication/AUR-052/integration.py", line 39, in check_runtime
+    installed = {name: version(name) for name in PACKAGES}
+                       ~~~~~~~^^^^^^
+  File "/Users/leo/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/lib/python3.13/importlib/metadata/__init__.py", line 987, in version
+    return distribution(distribution_name).version
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/leo/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/lib/python3.13/importlib/metadata/__init__.py", line 960, in distribution
+    return Distribution.from_name(distribution_name)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/leo/.local/share/uv/python/cpython-3.13.18-macos-aarch64-none/lib/python3.13/importlib/metadata/__init__.py", line 409, in from_name
+    raise PackageNotFoundError(name)
+importlib.metadata.PackageNotFoundError: No package metadata was found for numpy

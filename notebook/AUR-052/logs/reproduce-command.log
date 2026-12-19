@@ -1,0 +1,108 @@
+Evidence directory: /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr
++ date -u +%FT%TZ
+2026-12-07T20:53:12Z
++ local_only /Users/leo/.local/bin/uv --no-config --offline --no-python-downloads --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache venv --python /Users/leo/.local/share/uv/python/cpython-3.13-macos-aarch64-none/bin/python3.13 /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv
++ /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)(deny file-write*)(allow file-write* (subpath "/Users/leo/Aurora_Prepublication/AUR-052"))' /Users/leo/.local/bin/uv --no-config --offline --no-python-downloads --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache venv --python /Users/leo/.local/share/uv/python/cpython-3.13-macos-aarch64-none/bin/python3.13 /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv
+Using CPython 3.13.18 interpreter at: /Users/leo/.local/share/uv/python/cpython-3.13-macos-aarch64-none/bin/python3.13
+Creating virtual environment at: .reproduce.fA9dWmHr/venv
+Activate with: source .reproduce.fA9dWmHr/venv/bin/activate
++ local_only /Users/leo/.local/bin/uv --no-config --offline --no-python-downloads --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache pip install --no-deps --default-index https://pypi.org/simple --python /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -r requirements.txt
++ /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)(deny file-write*)(allow file-write* (subpath "/Users/leo/Aurora_Prepublication/AUR-052"))' /Users/leo/.local/bin/uv --no-config --offline --no-python-downloads --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache pip install --no-deps --default-index https://pypi.org/simple --python /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -r requirements.txt
+Using Python 3.13.18 environment at: .reproduce.fA9dWmHr/venv
+Resolved 5 packages in 13ms
+Installed 5 packages in 74ms
+ + joblib==1.5.3
+ + numpy==2.4.2
+ + scikit-learn==1.8.0
+ + scipy==1.16.3
+ + threadpoolctl==3.6.0
++ local_only /Users/leo/.local/bin/uv --no-config --offline --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache pip check --python /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python
++ /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)(deny file-write*)(allow file-write* (subpath "/Users/leo/Aurora_Prepublication/AUR-052"))' /Users/leo/.local/bin/uv --no-config --offline --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache pip check --python /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python
+Using Python 3.13.18 environment at: .reproduce.fA9dWmHr/venv
+Checked 5 packages in 4ms
+All installed packages are compatible
++ cd /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/replay/first
++ local_only /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -B -m unittest -v
++ /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)(deny file-write*)(allow file-write* (subpath "/Users/leo/Aurora_Prepublication/AUR-052"))' /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -B -m unittest -v
+test_bridge_separates_scopes_and_matches_exact_fixture_keys (test_integration.IntegrationTests.test_bridge_separates_scopes_and_matches_exact_fixture_keys) ... ok
+test_component_allowlist_fails_closed (test_integration.IntegrationTests.test_component_allowlist_fails_closed) ... ok
+test_future_only_candidate_stays_missing_at_model_boundary (test_integration.IntegrationTests.test_future_only_candidate_stays_missing_at_model_boundary) ... ok
+test_model_stage_rejects_input (test_integration.IntegrationTests.test_model_stage_rejects_input) ... ok
+test_production_is_unimplemented (test_integration.IntegrationTests.test_production_is_unimplemented) ... ok
+test_rejects_cached_output (test_notebook.NotebookRunnerTests.test_rejects_cached_output) ... ok
+test_runs_notebook_source_from_clean_shared_namespace (test_notebook.NotebookRunnerTests.test_runs_notebook_source_from_clean_shared_namespace) ... === cell 1/2 ===
+=== cell 2/2 ===
+42
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 35.638s
+
+OK
++ local_only /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -B -u execute_notebook.py
++ /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)(deny file-write*)(allow file-write* (subpath "/Users/leo/Aurora_Prepublication/AUR-052"))' /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -B -u execute_notebook.py
+=== cell 1/4 ===
+SYNTHETIC FIXTURE ONLY {"packages": {"joblib": "1.5.3", "numpy": "2.4.2", "scikit-learn": "1.8.0", "scipy": "1.16.3", "threadpoolctl": "3.6.0"}, "platform": "Darwin-arm64", "python": "3.13.18"}
+Verified vendor SHA-256: {"aur050.py": "b046b9624fb2b2205f28df7f17a6c56f785f259db55e92f5168bf1c1c6885660", "evaluate_fixture.py": "dc3641f15686526d46af252e5468c79676f203843bfa63d85d1187f722201e09", "verify.py": "1d9cdbc506e3aaa58ab665d5d33f946e6e6dd99d1f4f4dc2afeb04f5b8ce08b0"}
+=== cell 2/4 ===
+Invented cohort: 720 cases, 15 blocks; 30 split/lead slots
+Availability: {"absent": {"available": null, "indicator": 1, "issue": "2026-01-01T00:00:00+00:00", "missing": true, "selected_value": null, "shared_between_variants": true}, "at_cutoff": {"available": "2026-01-01T00:00:00+00:00", "indicator": 0, "issue": "2026-01-01T00:00:00+00:00", "missing": false, "selected_value": 7.0, "shared_between_variants": true}, "before_cutoff": {"available": "2025-12-31T23:59:59+00:00", "indicator": 0, "issue": "2026-01-01T00:00:00+00:00", "missing": false, "selected_value": 7.0, "shared_between_variants": true}, "future": {"available": "2026-01-01T00:00:01+00:00", "indicator": 1, "issue": "2026-01-01T00:00:00+00:00", "missing": true, "selected_value": null, "shared_between_variants": true}}
+=== cell 3/4 ===
+Fresh model verified: {"calibrator_fits": {"isotonic": 10, "platt": 50}, "forward_rows": 960, "grouped_inner_fits": 5400, "primary_rows": 3600, "run_pairs": 30}
+=== cell 4/4 ===
+primary toy-only {"bootstrap": {"attempted": 10000, "blocks": 15, "invalid": 0, "seed": 20261206, "valid": 10000}, "decision": "history_better", "estimate": -0.13350678388082432, "interval_95": [-0.14550178904501102, -0.12092217284873245], "missing_leads": [], "undefined_reason": null}
+forward toy-only {"bootstrap": {"attempted": 10000, "blocks": 4, "invalid": 0, "seed": 20261206, "valid": 10000}, "decision": "history_better", "estimate": -0.1174230486838499, "interval_95": [-0.14388296691479374, -0.07667581112848373], "missing_leads": [], "undefined_reason": null}
+scope,split,lead_min,planned,issued,verified,scored,geomagnetic_matched
+synthetic_only,primary,30,720,720,720,720,603
+synthetic_only,primary,60,720,720,720,720,625
+synthetic_only,primary,90,720,720,720,720,606
+synthetic_only,primary,120,720,720,720,720,620
+synthetic_only,primary,180,720,720,720,720,610
+synthetic_only,forward,30,192,192,192,192,164
+synthetic_only,forward,60,192,192,192,192,169
+synthetic_only,forward,90,192,192,192,192,156
+synthetic_only,forward,120,192,192,192,192,174
+synthetic_only,forward,180,192,192,192,192,153
+Figure: fixture_run/reliability.fixture.svg
++ cd /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/replay/second
++ local_only /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -B -u execute_notebook.py
++ /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)(deny file-write*)(allow file-write* (subpath "/Users/leo/Aurora_Prepublication/AUR-052"))' /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -B -u execute_notebook.py
+=== cell 1/4 ===
+SYNTHETIC FIXTURE ONLY {"packages": {"joblib": "1.5.3", "numpy": "2.4.2", "scikit-learn": "1.8.0", "scipy": "1.16.3", "threadpoolctl": "3.6.0"}, "platform": "Darwin-arm64", "python": "3.13.18"}
+Verified vendor SHA-256: {"aur050.py": "b046b9624fb2b2205f28df7f17a6c56f785f259db55e92f5168bf1c1c6885660", "evaluate_fixture.py": "dc3641f15686526d46af252e5468c79676f203843bfa63d85d1187f722201e09", "verify.py": "1d9cdbc506e3aaa58ab665d5d33f946e6e6dd99d1f4f4dc2afeb04f5b8ce08b0"}
+=== cell 2/4 ===
+Invented cohort: 720 cases, 15 blocks; 30 split/lead slots
+Availability: {"absent": {"available": null, "indicator": 1, "issue": "2026-01-01T00:00:00+00:00", "missing": true, "selected_value": null, "shared_between_variants": true}, "at_cutoff": {"available": "2026-01-01T00:00:00+00:00", "indicator": 0, "issue": "2026-01-01T00:00:00+00:00", "missing": false, "selected_value": 7.0, "shared_between_variants": true}, "before_cutoff": {"available": "2025-12-31T23:59:59+00:00", "indicator": 0, "issue": "2026-01-01T00:00:00+00:00", "missing": false, "selected_value": 7.0, "shared_between_variants": true}, "future": {"available": "2026-01-01T00:00:01+00:00", "indicator": 1, "issue": "2026-01-01T00:00:00+00:00", "missing": true, "selected_value": null, "shared_between_variants": true}}
+=== cell 3/4 ===
+Fresh model verified: {"calibrator_fits": {"isotonic": 10, "platt": 50}, "forward_rows": 960, "grouped_inner_fits": 5400, "primary_rows": 3600, "run_pairs": 30}
+=== cell 4/4 ===
+primary toy-only {"bootstrap": {"attempted": 10000, "blocks": 15, "invalid": 0, "seed": 20261206, "valid": 10000}, "decision": "history_better", "estimate": -0.13350678388082432, "interval_95": [-0.14550178904501102, -0.12092217284873245], "missing_leads": [], "undefined_reason": null}
+forward toy-only {"bootstrap": {"attempted": 10000, "blocks": 4, "invalid": 0, "seed": 20261206, "valid": 10000}, "decision": "history_better", "estimate": -0.1174230486838499, "interval_95": [-0.14388296691479374, -0.07667581112848373], "missing_leads": [], "undefined_reason": null}
+scope,split,lead_min,planned,issued,verified,scored,geomagnetic_matched
+synthetic_only,primary,30,720,720,720,720,603
+synthetic_only,primary,60,720,720,720,720,625
+synthetic_only,primary,90,720,720,720,720,606
+synthetic_only,primary,120,720,720,720,720,620
+synthetic_only,primary,180,720,720,720,720,610
+synthetic_only,forward,30,192,192,192,192,164
+synthetic_only,forward,60,192,192,192,192,169
+synthetic_only,forward,90,192,192,192,192,156
+synthetic_only,forward,120,192,192,192,192,174
+synthetic_only,forward,180,192,192,192,192,153
+Figure: fixture_run/reliability.fixture.svg
++ cd /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr
++ local_only /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -B verify_replays.py
++ /usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)(deny file-write*)(allow file-write* (subpath "/Users/leo/Aurora_Prepublication/AUR-052"))' /Users/leo/Aurora_Prepublication/AUR-052/.reproduce.fA9dWmHr/venv/bin/python -B verify_replays.py
+cf123eec9b8d9ac3eb6de8c05169722056020efcf69d332f5a2d9ada1693399b AUR-052.executed.ipynb
+345080e75992662df3a57293b0cd5ebf1e997f860a45c51bf6786fd732ac41a4 fixture_run/availability.fixture.json
+fa47cc03955a04c74e1d68a933cbe01e5e136d772d71c129cd467e7802cdc09c fixture_run/counts.fixture.csv
+899fa5bc45aedabaa1f8a74e20a02cc67cddd62e192f659d08ca345dc5f118ba fixture_run/evaluation.fixture.json
+20264fa16c24d3433198ece9f526e34e9d005f47a0cd58a40201ba9ff0de445e fixture_run/model_audit.fixture.json
+8edb683253a8799f8b406551540e9a08af300a530d896990039533ded76ff275 fixture_run/model_checks.fixture.json
+b95aa88c016f2ea19ff679f3f4f127ea5eeaedae86ed2be49e46a8cca35b6048 fixture_run/reliability.fixture.svg
+c665b97a2d93fde6ba0fa7d8b1713a2cf924e381904232169c1d6d38ce8546a4 fixture_run/runtime.fixture.json
+primary: verified 720 rows/lead over 15 blocks, delta -0.13350678388082432
+forward: verified 192 rows/lead over 4 blocks, delta -0.1174230486838499
+PASS: notebook, 7 products, two byte-identical runs, and independent saved-output checks
++ date -u +%FT%TZ
+2026-12-07T20:55:32Z

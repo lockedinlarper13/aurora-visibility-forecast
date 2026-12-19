@@ -1,0 +1,22 @@
+{
+ "case_status": {
+  "admitted": 24270,
+  "missing": 22740
+ },
+ "cases": 47010,
+ "cases_missing_but_fallback_admitted": 0,
+ "message_reasons": {
+  "admitted:AUR-040_verified_receipt": 926,
+  "admitted:AUR-047b_checkpoint_journaled_receipt": 75,
+  "admitted:B1_admission_audit_match": 2434,
+  "admitted:B1_new_fetch_journaled": 75,
+  "missing:missing_index": 20,
+  "missing:pre-AWS (archive starts 2021-01-01; NCAR not fetched, accepted gap)": 3235
+ },
+ "message_status": {
+  "admitted": 3510,
+  "missing": 3255
+ },
+ "planned_messages": 6765,
+ "windows": 3134
+}

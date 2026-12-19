@@ -1,0 +1,17 @@
+test_blocks_gap_exactly_24h_and_rotation (test_aur053_data.LabelBlindCohort.test_blocks_gap_exactly_24h_and_rotation) ... ok
+test_label_blind_dedup_worked_trace (test_aur053_data.LabelBlindCohort.test_label_blind_dedup_worked_trace) ... ok
+test_reader_never_materialises_outcome_and_guards_holdout (test_aur053_data.LabelBlindCohort.test_reader_never_materialises_outcome_and_guards_holdout) ... ok
+test_short30_rule (test_aur053_data.LabelBlindCohort.test_short30_rule) ... ok
+test_weather_inclusive_rules_windows_and_cells (test_aur053_data.LabelBlindCohort.test_weather_inclusive_rules_windows_and_cells) ... ok
+test_any_drop_mixed_majority_and_missing (test_aur053_data.LabelRules.test_any_drop_mixed_majority_and_missing) ... ok
+test_outcome_encodings (test_aur053_data.LabelRules.test_outcome_encodings) ... ok
+test_read_outcomes_projection_gate_and_holdout_guard (test_aur053_data.LabelRules.test_read_outcomes_projection_gate_and_holdout_guard) ... ok
+test_analysis_order_matches_aur054_plan (test_aur053_data.StaticAndSelection.test_analysis_order_matches_aur054_plan) ... ok
+test_gfs_delay_boundary_and_grid_index (test_aur053_data.StaticAndSelection.test_gfs_delay_boundary_and_grid_index) ... ok
+test_only_labels_py_reads_the_outcome (test_aur053_data.StaticAndSelection.test_only_labels_py_reads_the_outcome) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.203s
+
+OK
+exit 0

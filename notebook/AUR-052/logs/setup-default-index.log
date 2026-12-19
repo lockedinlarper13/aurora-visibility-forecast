@@ -1,0 +1,30 @@
+++ sandbox-exec -p '(version 1)(allow default)(deny network*)' uv --no-config --offline --no-python-downloads --cache-dir /Users/leo/Aurora_Prepublication/AUR-052/.offline-cache pip install -v --default-index https://pypi.org/simple --python .clean-venv/bin/python -r requirements.txt
+DEBUG uv 0.13.12 (093e301bd 2026-12-01 aarch64-apple-darwin)
+DEBUG Checking for Python interpreter at path `.clean-venv/bin/python`
+Using Python 3.13.18 environment at: .clean-venv
+DEBUG At least one requirement is not satisfied: threadpoolctl==3.6.0
+DEBUG Using request connect timeout of 10s and read timeout of 30s
+DEBUG Solving with installed Python version: 3.13.18
+DEBUG Solving with target Python version: >=3.13.18
+DEBUG Adding direct dependency: numpy>=2.4.2, <2.4.2+
+DEBUG Adding direct dependency: scipy>=1.16.3, <1.16.3+
+DEBUG Adding direct dependency: scikit-learn>=1.8.0, <1.8.0+
+DEBUG Adding direct dependency: joblib>=1.5.3, <1.5.3+
+DEBUG Adding direct dependency: threadpoolctl>=3.6.0, <3.6.0+
+DEBUG Searching for a compatible version of numpy (>=2.4.2, <2.4.2+)
+DEBUG Selecting: numpy==2.4.2 [compatible] (numpy-2.4.2-cp313-cp313-macosx_14_0_arm64.whl)
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/7b/91/984aca2ec129e2757d1e4e3c81c3fcda9d0f85b74670a094cc443d9ee949/joblib-1.5.3-py3-none-any.whl.metadata
+WARN `joblib==1.5.3` needs to be downloaded from a registry
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/da/b4/f805ab79293c728b9a99438775ce51885fd4f31b76178767cfc718701a39/numpy-2.4.2-cp313-cp313-macosx_14_0_arm64.whl.metadata
+WARN `numpy==2.4.2` needs to be downloaded from a registry
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/15/65/3a9400efd0228a176e6ec3454b1fa998fbbb5a8defa1672c3f65706987db/scipy-1.16.3-cp313-cp313-macosx_14_0_arm64.whl.metadata
+WARN numpy needs to be downloaded from a registry
+WARN `scipy==1.16.3` needs to be downloaded from a registry
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/58/37/31b83b2594105f61a381fc74ca19e8780ee923be2d496fcd8d2e1147bd99/scikit_learn-1.8.0-cp313-cp313-macosx_12_0_arm64.whl.metadata
+WARN `scikit-learn==1.8.0` needs to be downloaded from a registry
+DEBUG Sending fresh GET request for: https://files.pythonhosted.org/packages/32/d5/f9a850d79b0851d1d4ef6456097579a9005b31fea68726a4ae5f2d82ddd9/threadpoolctl-3.6.0-py3-none-any.whl.metadata
+WARN `threadpoolctl==3.6.0` needs to be downloaded from a registry
+error: No solution found when resolving dependencies
+  cause: Because numpy==2.4.2 needs to be downloaded from a registry and you require numpy==2.4.2, we can conclude that your requirements are unsatisfiable.
+
+hint: Packages were unavailable because the network was disabled. When the network is disabled, registry packages may only be read from the cache.

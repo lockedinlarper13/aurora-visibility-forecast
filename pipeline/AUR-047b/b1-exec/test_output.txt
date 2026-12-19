@@ -1,0 +1,26 @@
+# command: sandbox-exec -f sandbox.sb /Users/leo/Aurora_Data_v3/.venv/bin/python -W ignore::ResourceWarning -m unittest -v test_b1exec  (network-outbound denied except localhost)
+# utc_start: 2026-12-09T07:11:15Z
+# b1exec.py sha256: a2d456c02762342ce3339ed101c64d287f2c603a2eae153b1ed2bafdd04a9f7a
+# test_b1exec.py sha256: 3f07234491672c613ea1d35cc50ece14ad17bdf93483fa7dde57d3ff4416d80e
+test_00_journal_durability_pragmas (test_b1exec.T.test_00_journal_durability_pragmas) ... ok
+test_01_success (test_b1exec.T.test_01_success) ... ok
+test_02_wrong_content_range (test_b1exec.T.test_02_wrong_content_range) ... ok
+test_03_whole_object_200_rejected_and_charged (test_b1exec.T.test_03_whole_object_200_rejected_and_charged) ... ok
+test_04_short_body_retried_then_failed (test_b1exec.T.test_04_short_body_retried_then_failed) ... ok
+test_05_short_declared_content_length (test_b1exec.T.test_05_short_declared_content_length) ... ok
+test_06_mid_transfer_reset_then_retry (test_b1exec.T.test_06_mid_transfer_reset_then_retry) ... ok
+test_07_budget_exhaustion (test_b1exec.T.test_07_budget_exhaustion) ... ok
+test_08_head_metadata_uncharged (test_b1exec.T.test_08_head_metadata_uncharged) ... ok
+test_09_no_redirect_and_412 (test_b1exec.T.test_09_no_redirect_and_412) ... ok
+test_10_parallelism_limit (test_b1exec.T.test_10_parallelism_limit) ... ok
+test_11_base_url_allowlist (test_b1exec.T.test_11_base_url_allowlist) ... ok
+test_12_resume_after_kill (test_b1exec.T.test_12_resume_after_kill) ... ok
+test_13_cap_mismatch_on_reopen (test_b1exec.T.test_13_cap_mismatch_on_reopen) ... ok
+test_14_message_pipeline_idx_range_decode (test_b1exec.T.test_14_message_pipeline_idx_range_decode) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 8.736s
+
+OK
+# exit_status: 0
+# utc_end: 2026-12-09T07:11:24Z

@@ -1,0 +1,362 @@
+{
+  "all_accepted_reports_full_snapshot": 28645,
+  "cleaned": {
+    "added_reports": 0,
+    "cell_windows": 12640,
+    "cleaned_reports": 16770,
+    "event_blocks": 395,
+    "folds": [
+      {
+        "blocks": 1,
+        "cell_windows": 3440,
+        "fold": 1,
+        "rows": 17200,
+        "windows": 413
+      },
+      {
+        "blocks": 71,
+        "cell_windows": 2300,
+        "fold": 2,
+        "rows": 11500,
+        "windows": 536
+      },
+      {
+        "blocks": 107,
+        "cell_windows": 2300,
+        "fold": 3,
+        "rows": 11500,
+        "windows": 1255
+      },
+      {
+        "blocks": 108,
+        "cell_windows": 2300,
+        "fold": 4,
+        "rows": 11500,
+        "windows": 1291
+      },
+      {
+        "blocks": 108,
+        "cell_windows": 2300,
+        "fold": 5,
+        "rows": 11500,
+        "windows": 1288
+      }
+    ],
+    "grid_deg": 1.0,
+    "name": "cleaned",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "planned_rows": 63200,
+    "reports": 16770,
+    "reports_in_period": 21215,
+    "windows": 4783
+  },
+  "dedup": {
+    "added_reports": 4339,
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "dedup_removed_reports": 106,
+    "event_blocks": 350,
+    "folds": [
+      {
+        "blocks": 1,
+        "cell_windows": 4107,
+        "fold": 1,
+        "rows": 20535,
+        "windows": 500
+      },
+      {
+        "blocks": 1,
+        "cell_windows": 3891,
+        "fold": 2,
+        "rows": 19455,
+        "windows": 1091
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2849,
+        "fold": 3,
+        "rows": 14245,
+        "windows": 1767
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2848,
+        "fold": 4,
+        "rows": 14240,
+        "windows": 1586
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2848,
+        "fold": 5,
+        "rows": 14240,
+        "windows": 1467
+      }
+    ],
+    "grid_deg": 1.0,
+    "name": "dedup",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "planned_rows": 82715,
+    "reports": 21109,
+    "reports_in_period": 21215,
+    "windows": 6411
+  },
+  "full": {
+    "added_reports": 6367,
+    "b2_full_dedup_check": 139,
+    "cell_windows": 23611,
+    "cleaned_reports": 22278,
+    "event_blocks": 791,
+    "folds": [
+      {
+        "blocks": 140,
+        "cell_windows": 4723,
+        "fold": 1,
+        "rows": 23615,
+        "windows": 1062
+      },
+      {
+        "blocks": 145,
+        "cell_windows": 4722,
+        "fold": 2,
+        "rows": 23610,
+        "windows": 1808
+      },
+      {
+        "blocks": 168,
+        "cell_windows": 4722,
+        "fold": 3,
+        "rows": 23610,
+        "windows": 3282
+      },
+      {
+        "blocks": 169,
+        "cell_windows": 4722,
+        "fold": 4,
+        "rows": 23610,
+        "windows": 2965
+      },
+      {
+        "blocks": 169,
+        "cell_windows": 4722,
+        "fold": 5,
+        "rows": 23610,
+        "windows": 2881
+      }
+    ],
+    "grid_deg": 1.0,
+    "name": "full",
+    "period_start": "snapshot start",
+    "planned_rows": 118055,
+    "reports": 28645,
+    "reports_in_period": 28645,
+    "windows": 11998
+  },
+  "grid05": {
+    "added_reports": 4445,
+    "cell_windows": 17810,
+    "cleaned_reports": 16770,
+    "event_blocks": 350,
+    "folds": [
+      {
+        "blocks": 1,
+        "cell_windows": 4875,
+        "fold": 1,
+        "rows": 24375,
+        "windows": 500
+      },
+      {
+        "blocks": 1,
+        "cell_windows": 4175,
+        "fold": 2,
+        "rows": 20875,
+        "windows": 1091
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2920,
+        "fold": 3,
+        "rows": 14600,
+        "windows": 1775
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2920,
+        "fold": 4,
+        "rows": 14600,
+        "windows": 1497
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2920,
+        "fold": 5,
+        "rows": 14600,
+        "windows": 1548
+      }
+    ],
+    "grid_deg": 0.5,
+    "name": "grid05",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "planned_rows": 89050,
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+  },
+  "grid2": {
+    "added_reports": 4445,
+    "cell_windows": 14950,
+    "cleaned_reports": 16770,
+    "event_blocks": 350,
+    "folds": [
+      {
+        "blocks": 1,
+        "cell_windows": 3503,
+        "fold": 1,
+        "rows": 17515,
+        "windows": 1091
+      },
+      {
+        "blocks": 1,
+        "cell_windows": 3254,
+        "fold": 2,
+        "rows": 16270,
+        "windows": 500
+      },
+      {
+        "blocks": 115,
+        "cell_windows": 2731,
+        "fold": 3,
+        "rows": 13655,
+        "windows": 1687
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2731,
+        "fold": 4,
+        "rows": 13655,
+        "windows": 1606
+      },
+      {
+        "blocks": 117,
+        "cell_windows": 2731,
+        "fold": 5,
+        "rows": 13655,
+        "windows": 1527
+      }
+    ],
+    "grid_deg": 2.0,
+    "name": "grid2",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "planned_rows": 74750,
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+  },
+  "labels_module_imported": false,
+  "primary": {
+    "added_reports": 4445,
+    "b2_reproduced": "reports, windows, cell-windows, blocks and per-window block+fold identical to AUR-047 b2_windows.csv",
+    "cell_windows": 16543,
+    "cleaned_reports": 16770,
+    "event_blocks": 350,
+    "folds": [
+      {
+        "blocks": 1,
+        "cell_windows": 4107,
+        "fold": 1,
+        "rows": 20535,
+        "windows": 500
+      },
+      {
+        "blocks": 1,
+        "cell_windows": 3891,
+        "fold": 2,
+        "rows": 19455,
+        "windows": 1091
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2849,
+        "fold": 3,
+        "rows": 14245,
+        "windows": 1767
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2848,
+        "fold": 4,
+        "rows": 14240,
+        "windows": 1586
+      },
+      {
+        "blocks": 116,
+        "cell_windows": 2848,
+        "fold": 5,
+        "rows": 14240,
+        "windows": 1467
+      }
+    ],
+    "grid_deg": 1.0,
+    "name": "primary",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "planned_rows": 82715,
+    "reports": 21215,
+    "reports_in_period": 21215,
+    "windows": 6411
+  },
+  "short30": {
+    "added_reports": 3880,
+    "cell_windows": 11828,
+    "cleaned_reports": 10452,
+    "duration_exclusions": {
+      "negative_duration": 0,
+      "no_time_end": 0,
+      "over_30_min": 6883
+    },
+    "event_blocks": 357,
+    "folds": [
+      {
+        "blocks": 1,
+        "cell_windows": 2825,
+        "fold": 1,
+        "rows": 14125,
+        "windows": 464
+      },
+      {
+        "blocks": 1,
+        "cell_windows": 2405,
+        "fold": 2,
+        "rows": 12025,
+        "windows": 766
+      },
+      {
+        "blocks": 119,
+        "cell_windows": 2200,
+        "fold": 3,
+        "rows": 11000,
+        "windows": 1281
+      },
+      {
+        "blocks": 118,
+        "cell_windows": 2199,
+        "fold": 4,
+        "rows": 10995,
+        "windows": 1386
+      },
+      {
+        "blocks": 118,
+        "cell_windows": 2199,
+        "fold": 5,
+        "rows": 10995,
+        "windows": 1300
+      }
+    ],
+    "grid_deg": 1.0,
+    "name": "short30",
+    "period_start": "2021-01-01T00:00:00+00:00",
+    "planned_rows": 59140,
+    "reports": 14332,
+    "reports_in_period": 21215,
+    "windows": 5197
+  }
+}

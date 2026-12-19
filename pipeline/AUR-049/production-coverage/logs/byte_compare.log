@@ -1,0 +1,13 @@
+identical ./cohort_source_diagnostic.csv
+identical ./features.parquet
+identical ./gfs_missing_by_cohort_source.csv
+identical ./missing_by_feature.csv
+identical ./missing_by_group.csv
+identical ./provenance.parquet
+identical ./summary.json
+identical ./work/cellwindows.csv
+identical ./work/cohort_info.json
+identical ./work/geometry.csv
+identical ./work/geometry_info.json
+same file list
+files compared 11, different 0
